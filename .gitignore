@@ -1,0 +1,7 @@
+node_modules/
+dist/
+dist-artifact/
+*.log
+.env
+.DS_Store
+public/pdf.worker.min.js
