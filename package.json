@@ -1,0 +1,36 @@
+{
+  "name": "tenderlens",
+  "version": "1.0.0",
+  "description": "AI-powered manufacturing project intelligence: techno-commercial evaluation of vendor quotations, BOQs and specifications",
+  "scripts": {
+    "dev": "vite",
+    "build": "cp node_modules/pdfjs-dist/build/pdf.worker.min.mjs public/pdf.worker.min.js && vite build",
+    "start": "node server/server.mjs",
+    "test": "vitest run",
+    "typecheck": "tsc --noEmit -p .",
+    "analyze": "tsx cli/analyze.ts",
+    "samples": "python3 samples/generate_samples.py",
+    "build:artifact": "vite build --mode artifact"
+  },
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "express": "^4.22.3",
+    "mammoth": "1.13.0",
+    "pdfjs-dist": "^4.10.38",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "xlsx": "^0.18.5"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.12",
+    "@types/react": "^18.3.33",
+    "@types/react-dom": "^18.3.7",
+    "@vitejs/plugin-react": "^4.7.0",
+    "tsx": "^4.23.16",
+    "typescript": "^5.9.3",
+    "vite": "^6.4.6",
+    "vitest": "^3.2.7"
+  },
+  "type": "module"
+}

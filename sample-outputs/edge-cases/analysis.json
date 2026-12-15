@@ -1,0 +1,1998 @@
+{
+  "generatedAt": "2026-12-15T22:15:34.397Z",
+  "settings": {
+    "currency": "INR",
+    "analysisDate": "2026-12-16",
+    "weights": {
+      "commercial": 60,
+      "technical": 30,
+      "terms": 10
+    },
+    "outlierPct": 12,
+    "estimateVariancePct": 10,
+    "costOfCapitalPct": 10,
+    "maxDeviationsForConditional": 2,
+    "defaultGstPct": 18,
+    "missingItemLoading": "max",
+    "unstatedFreightPct": 1.5
+  },
+  "project": {
+    "name": "Compressed Air System - Plant 3, Hosur",
+    "ref": "RFQ/CA/2026/207",
+    "client": "Deccan Forge & Castings Ltd (fictional)"
+  },
+  "documents": [
+    {
+      "id": "doc_1_vsz4",
+      "fileName": "01_BOQ_Compressed_Air.xlsx",
+      "kind": "boq",
+      "party": "BILL OF QUANTITIES",
+      "ref": "RFQ/CA/2026/207",
+      "currency": "INR",
+      "items": [
+        {
+          "ref": "1",
+          "description": "Oil-free screw air compressor 500 cfm @ 7.5 bar, 75 kW, IE3 motor",
+          "qty": 2,
+          "unit": "Nos",
+          "rate": 3200000,
+          "amount": 6400000
+        },
+        {
+          "ref": "2",
+          "description": "Refrigerated air dryer 600 cfm, pressure dew point +3 deg C",
+          "qty": 2,
+          "unit": "Nos",
+          "rate": 450000,
+          "amount": 900000
+        },
+        {
+          "ref": "3",
+          "description": "Air receiver 5 m3, 10 bar design, IBR approved",
+          "qty": 1,
+          "unit": "Nos",
+          "rate": 380000,
+          "amount": 380000
+        },
+        {
+          "ref": "4",
+          "description": "Coalescing filter 0.01 micron, 600 cfm",
+          "qty": 4,
+          "unit": "Nos",
+          "rate": 65000,
+          "amount": 260000
+        },
+        {
+          "ref": "5",
+          "description": "Aluminium compressed air pipe 63 mm with fittings",
+          "qty": 250,
+          "unit": "m",
+          "rate": 2100,
+          "amount": 525000
+        },
+        {
+          "ref": "6",
+          "description": "Ball valve 63 mm",
+          "qty": 20,
+          "unit": "Nos",
+          "rate": 6500,
+          "amount": 130000
+        },
+        {
+          "ref": "7",
+          "description": "Non-return valve 80 mm",
+          "qty": 2,
+          "unit": "Nos",
+          "rate": 18000,
+          "amount": 36000
+        },
+        {
+          "ref": "8",
+          "description": "Compressor master controller (sequencer) for 4 compressors",
+          "qty": 1,
+          "unit": "Set",
+          "rate": 550000,
+          "amount": 550000
+        },
+        {
+          "ref": "9",
+          "description": "Thermal mass flow meter 80 mm, accuracy 1.5% of reading",
+          "qty": 2,
+          "unit": "Nos",
+          "rate": 140000,
+          "amount": 280000
+        },
+        {
+          "ref": "10",
+          "description": "Installation, testing and commissioning",
+          "qty": 1,
+          "unit": "Lot",
+          "rate": 750000,
+          "amount": 750000
+        },
+        {
+          "ref": "11",
+          "description": "ALTERNATE (optional): variable speed drive compressor 500 cfm in lieu of item 1",
+          "qty": 2,
+          "unit": "Nos",
+          "rate": 4100000,
+          "amount": 8200000,
+          "optional": true
+        }
+      ],
+      "summary": {
+        "subtotal": 10211000
+      },
+      "terms": {},
+      "techParams": [],
+      "notes": [
+        "C. ELECTRICAL AND INSTRUMENTATION"
+      ],
+      "project": "Compressed Air System - Plant 3, Hosur",
+      "method": "rules",
+      "confidence": 0.7,
+      "warnings": [],
+      "textChars": 1163
+    },
+    {
+      "id": "doc_2_xsy5",
+      "fileName": "02_Spec_Compressed_Air.docx",
+      "kind": "specification",
+      "party": "Technical Specification: Compressed Air System",
+      "ref": "RFQ/CA/2026/207",
+      "date": "2026-10-10",
+      "currency": "INR",
+      "items": [],
+      "summary": {},
+      "terms": {
+        "freightText": "The bidder shall quote firm prices on FOR site basis, inclusive of freight, packing and forwarding.",
+        "freightIncluded": true,
+        "pfText": "The bidder shall quote firm prices on FOR site basis, inclusive of freight, packing and forwarding.",
+        "pfIncluded": true,
+        "paymentText": "An advance of maximum 10% will be released against an advance bank guarantee",
+        "advancePct": 10,
+        "deliveryWeeks": 14,
+        "deliveryText": "Delivery shall be completed within 14 weeks from the purchase order.",
+        "warrantyMonths": 24,
+        "warrantyText": "The equipment shall be guaranteed for a period of 24 months from commissioning.",
+        "validityDays": 120,
+        "validityText": "Offers shall remain valid for 120 days from the due date.",
+        "gstPct": 18
+      },
+      "techParams": [
+        {
+          "name": "Free air delivery",
+          "value": "Min. 500 cfm at 7.5 bar"
+        },
+        {
+          "name": "Working pressure",
+          "value": "7.5 bar(g)"
+        },
+        {
+          "name": "Specific power",
+          "value": "Not exceeding 18 kW/100 cfm"
+        },
+        {
+          "name": "Oil content at outlet",
+          "value": "Class 0 as per ISO 8573-1"
+        },
+        {
+          "name": "Noise level",
+          "value": "Max. 72 dB(A) at 1 m"
+        },
+        {
+          "name": "Pressure dew point",
+          "value": "+3 deg C or lower"
+        },
+        {
+          "name": "Motor efficiency class",
+          "value": "IE3 or better"
+        },
+        {
+          "name": "Motor enclosure",
+          "value": "IP55 minimum"
+        },
+        {
+          "name": "Receiver design code",
+          "value": "IS 2825, IBR approved"
+        },
+        {
+          "name": "Pipe material",
+          "value": "Aluminium alloy, powder coated"
+        },
+        {
+          "name": "Controller",
+          "value": "Sequencer for minimum 4 compressors"
+        },
+        {
+          "name": "Flow meter accuracy",
+          "value": "±1.5 % of reading or better"
+        }
+      ],
+      "notes": [],
+      "project": "Compressed Air System - Plant 3, Hosur",
+      "client": "Deccan Forge & Castings Ltd (fictional)",
+      "method": "rules",
+      "confidence": 0.5,
+      "warnings": [],
+      "textChars": 1630
+    },
+    {
+      "id": "doc_3_jqpc",
+      "fileName": "03_Quote_Kaveri_Compressors.csv",
+      "kind": "quotation",
+      "party": "Kaveri Compressors Pvt. Ltd.",
+      "ref": "KCPL/Q/2026/311",
+      "date": "2026-12-02",
+      "currency": "INR",
+      "items": [
+        {
+          "ref": "1",
+          "description": "Refrig. dryer 600 CFM, PDP +3 C",
+          "qty": 2,
+          "unit": "Each",
+          "rate": 440000,
+          "amount": 880000
+        },
+        {
+          "ref": "2",
+          "description": "Screw compressor oil free 500 CFM 7.5 bar 75kW",
+          "qty": 2,
+          "unit": "Nos",
+          "rate": 3150000,
+          "amount": 6300000
+        },
+        {
+          "ref": "3",
+          "description": "Air receiver 5 m3 IBR",
+          "qty": 1,
+          "unit": "Nos",
+          "rate": 360000,
+          "amount": 360000
+        },
+        {
+          "ref": "4",
+          "description": "Coalescing filter 0.01 micron",
+          "qty": 4,
+          "unit": "Each",
+          "rate": 62000,
+          "amount": 248000
+        },
+        {
+          "ref": "5",
+          "description": "Al pipe 63 mm incl. fittings",
+          "qty": 250,
+          "unit": "RMT",
+          "rate": 2050,
+          "amount": 512500
+        },
+        {
+          "ref": "6",
+          "description": "Ball valve 63NB",
+          "qty": 20,
+          "unit": "Nos",
+          "rate": 6200,
+          "amount": 124000
+        },
+        {
+          "ref": "7",
+          "description": "NRV 80 NB",
+          "qty": 2,
+          "unit": "Nos",
+          "rate": 17500,
+          "amount": 35000
+        },
+        {
+          "ref": "8",
+          "description": "Master controller / sequencer",
+          "qty": 1,
+          "unit": "Set",
+          "rate": 520000,
+          "amount": 520000
+        },
+        {
+          "ref": "9",
+          "description": "Thermal mass flowmeter 80 mm",
+          "qty": 2,
+          "unit": "Nos",
+          "rate": 135000,
+          "amount": 270000
+        },
+        {
+          "ref": "10",
+          "description": "Erection, testing & commissioning",
+          "qty": 1,
+          "unit": "Lot",
+          "rate": 680000,
+          "amount": 680000
+        }
+      ],
+      "summary": {
+        "subtotal": 9929500,
+        "discountAmount": 198590,
+        "discountPct": 2,
+        "netTotal": 9730910,
+        "gstPct": 18,
+        "pfPct": 10
+      },
+      "terms": {
+        "gstPct": 18,
+        "paymentText": "Terms: Payment 10% advance, balance against delivery",
+        "advancePct": 10,
+        "deliveryWeeks": 12,
+        "deliveryText": "Delivery 12 weeks from PO",
+        "warrantyMonths": 18,
+        "warrantyText": "Warranty 18 months from commissioning",
+        "validityDays": 60,
+        "validityText": "Validity 60 days",
+        "freightText": "Freight extra at actuals",
+        "freightIncluded": false,
+        "pfText": "Packing included",
+        "pfIncluded": true,
+        "pfPct": 10
+      },
+      "techParams": [
+        {
+          "name": "Free air delivery",
+          "value": "500 cfm at 7.5 bar"
+        },
+        {
+          "name": "Working pressure",
+          "value": "7.5 bar"
+        },
+        {
+          "name": "Specific power",
+          "value": "17.8 kW/100 cfm"
+        },
+        {
+          "name": "Oil content at outlet",
+          "value": "Class 0"
+        },
+        {
+          "name": "Noise level",
+          "value": "75 dB(A)"
+        },
+        {
+          "name": "Pressure dew point",
+          "value": "+3 deg C"
+        },
+        {
+          "name": "Motor efficiency class",
+          "value": "IE3"
+        },
+        {
+          "name": "Motor enclosure",
+          "value": "IP55"
+        },
+        {
+          "name": "Receiver design code",
+          "value": "IS 2825, IBR"
+        },
+        {
+          "name": "Pipe material",
+          "value": "Aluminium"
+        },
+        {
+          "name": "Controller",
+          "value": "Sequencer, 6 compressors"
+        },
+        {
+          "name": "Flow meter accuracy",
+          "value": "±1 % of reading"
+        }
+      ],
+      "notes": [],
+      "method": "rules",
+      "confidence": 1,
+      "warnings": [],
+      "textChars": 1537
+    },
+    {
+      "id": "doc_4_qzsh",
+      "fileName": "04_Quote_Nilgiri_Air.txt",
+      "kind": "quotation",
+      "party": "NILGIRI AIR SYSTEMS LLP",
+      "ref": "NAS/2026/0091",
+      "date": "2026-11-28",
+      "currency": "INR",
+      "items": [
+        {
+          "ref": "1",
+          "description": "Oil free screw compressor 500 cfm, 7.5 bar, 75 kW, IE4 motor",
+          "qty": 2,
+          "unit": "No",
+          "rate": 3090000,
+          "amount": 6180000
+        },
+        {
+          "ref": "2",
+          "description": "Refrigerated dryer 600 cfm",
+          "qty": 2,
+          "unit": "No",
+          "rate": 470000,
+          "amount": 940000
+        },
+        {
+          "ref": "3",
+          "description": "Air receiver 5 m3",
+          "qty": 1,
+          "unit": "No",
+          "rate": 395000,
+          "amount": 395000
+        },
+        {
+          "ref": "4",
+          "description": "Coalescing filter 0.01 micron",
+          "qty": 4,
+          "unit": "No",
+          "rate": 70000,
+          "amount": 280000
+        },
+        {
+          "ref": "5",
+          "description": "Aluminium pipe 63 mm",
+          "qty": 250,
+          "unit": "m",
+          "rate": 2250,
+          "amount": 562500
+        },
+        {
+          "ref": "6",
+          "description": "Ball valve 63 mm",
+          "qty": 20,
+          "unit": "No",
+          "rate": 7000,
+          "amount": 140000
+        },
+        {
+          "ref": "7",
+          "description": "NRV 80 mm",
+          "qty": 2,
+          "unit": "No",
+          "rate": 19000,
+          "amount": 38000
+        },
+        {
+          "ref": "8",
+          "description": "Sequencer controller",
+          "qty": 1,
+          "unit": "Set",
+          "rate": 580000,
+          "amount": 580000
+        },
+        {
+          "ref": "10",
+          "description": "Installation and commissioning",
+          "qty": 1,
+          "unit": "Lot",
+          "rate": 720000,
+          "amount": 720000
+        },
+        {
+          "ref": "11",
+          "description": "ALTERNATE: VSD compressor 500 cfm in lieu of item 1 (optional)",
+          "qty": 2,
+          "unit": "No",
+          "rate": 3950000,
+          "amount": 7900000,
+          "optional": true
+        }
+      ],
+      "summary": {
+        "subtotal": 9835500
+      },
+      "terms": {
+        "validityDays": 90,
+        "validityText": "Our prices are valid for 3 months.",
+        "warrantyMonths": 24,
+        "warrantyText": "The compressors carry a warranty of 2 years from commissioning.",
+        "deliveryWeeks": 8.6,
+        "deliveryText": "Delivery: 60 days from receipt of PO with advance.",
+        "paymentText": "Payment: 25% advance along with PO, 75% against pro-forma invoice before dispatch.",
+        "advancePct": 25,
+        "freightText": "Freight and insurance extra at actuals.",
+        "freightIncluded": false,
+        "pfText": "P&F included.",
+        "pfIncluded": true,
+        "gstPct": 18
+      },
+      "techParams": [
+        {
+          "name": "Free air delivery",
+          "value": "505 cfm at 7.5 bar"
+        },
+        {
+          "name": "Working pressure",
+          "value": "7.5 bar"
+        },
+        {
+          "name": "Specific power",
+          "value": "16.9 kW/100 cfm"
+        },
+        {
+          "name": "Oil content at outlet",
+          "value": "Class 0"
+        },
+        {
+          "name": "Noise level",
+          "value": "70 dB(A)"
+        },
+        {
+          "name": "Pressure dew point",
+          "value": "+3 deg C"
+        },
+        {
+          "name": "Motor efficiency class",
+          "value": "IE4"
+        },
+        {
+          "name": "Motor enclosure",
+          "value": "IP55"
+        },
+        {
+          "name": "Receiver design code",
+          "value": "IS 2825, IBR approved"
+        },
+        {
+          "name": "Pipe material",
+          "value": "Aluminium alloy, powder coated"
+        },
+        {
+          "name": "Controller",
+          "value": "Complied"
+        }
+      ],
+      "notes": [
+        "Note: Thermal mass flow meters are not in our scope."
+      ],
+      "method": "rules",
+      "confidence": 1,
+      "warnings": [],
+      "textChars": 1766
+    },
+    {
+      "id": "doc_5_b36s",
+      "fileName": "05_Quote_Orion_Pneumatics.pdf",
+      "kind": "quotation",
+      "party": "Orion Pneumatics Pvt Ltd",
+      "ref": "OPPL/26/Q-1488",
+      "date": "2026-11-01",
+      "currency": "INR",
+      "items": [
+        {
+          "ref": "1",
+          "description": "Oil free screw air compressor 500 cfm @ 7.5 bar, 75 kW premium efficiency (IE3) motor. Includes all accessories, foundation bolts, anti-vibration pads, first fill of consumables, pre-dispatch inspection at our works and documentation in three sets.",
+          "qty": 2,
+          "unit": "Nos",
+          "rate": 2985000,
+          "amount": 5970000
+        },
+        {
+          "ref": "2",
+          "description": "Refrigerated air dryer 600 cfm, dew point +5 deg C. Includes all accessories, foundation bolts, anti-vibration pads, first fill of consumables, pre-dispatch inspection at our works and documentation in three sets.",
+          "qty": 2,
+          "unit": "Nos",
+          "rate": 420000,
+          "amount": 840000
+        },
+        {
+          "ref": "3",
+          "description": "Air receiver 5 m3, 10 bar, designed to ASME Sec VIII Div 1. Includes all accessories, foundation bolts, anti-vibration pads, first fill of consumables, pre-dispatch inspection at our works and documentation in three sets.",
+          "qty": 1,
+          "unit": "Nos",
+          "rate": 340000,
+          "amount": 340000
+        },
+        {
+          "ref": "4",
+          "description": "Coalescing filter 0.01 micron, set of 4 filters with auto drains. Includes all accessories, foundation bolts, anti-vibration pads, first fill of consumables, pre-dispatch inspection at our works and documentation in three sets.",
+          "qty": 1,
+          "unit": "Set",
+          "rate": 236000,
+          "amount": 236000
+        },
+        {
+          "ref": "5",
+          "description": "Compressed air pipe 63 mm, GI (galvanised iron) heavy class with fittings. Includes all accessories, foundation bolts, anti-vibration pads, first fill of consumables, pre-dispatch inspection at our works and documentation in three sets.",
+          "qty": 300,
+          "unit": "m",
+          "rate": 1650,
+          "amount": 495000
+        },
+        {
+          "ref": "6",
+          "description": "Ball valve 63 mm. Includes all accessories, foundation bolts, anti-vibration pads, first fill of consumables, pre-dispatch inspection at our works and documentation in three sets.",
+          "qty": 20,
+          "unit": "Nos",
+          "rate": 5900,
+          "amount": 118000
+        },
+        {
+          "ref": "7",
+          "description": "Non-return valve 80 mm. Includes all accessories, foundation bolts, anti-vibration pads, first fill of consumables, pre-dispatch inspection at our works and documentation in three sets.",
+          "qty": 2,
+          "unit": "Nos",
+          "rate": 16800,
+          "amount": 33600
+        },
+        {
+          "ref": "8",
+          "description": "Master controller (sequencer) for 4 compressors. Includes all accessories, foundation bolts, anti-vibration pads, first fill of consumables, pre-dispatch inspection at our works and documentation in three sets.",
+          "qty": 1,
+          "unit": "Set",
+          "rate": 510000,
+          "amount": 510000
+        },
+        {
+          "ref": "9",
+          "description": "Thermal mass flow meter 80 mm. Includes all accessories, foundation bolts, anti-vibration pads, first fill of consumables, pre-dispatch inspection at our works and documentation in three sets.",
+          "qty": 2,
+          "unit": "Nos",
+          "rate": 129000,
+          "amount": 258000
+        },
+        {
+          "ref": "10",
+          "description": "Installation, testing and commissioning at site. Includes all accessories, foundation bolts, anti-vibration pads, first fill of consumables, pre-dispatch inspection at our works and documentation in three sets.",
+          "qty": 1,
+          "unit": "Lot",
+          "rate": 640000,
+          "amount": 640000
+        }
+      ],
+      "summary": {
+        "subtotal": 9490600,
+        "gstPct": 18,
+        "gstAmount": 1708308,
+        "grandTotal": 11198908
+      },
+      "terms": {
+        "paymentText": "Payment: 10% advance, 90% against delivery.",
+        "advancePct": 10,
+        "deliveryWeeks": 10,
+        "deliveryText": "Delivery: 10 weeks from PO.",
+        "warrantyMonths": 12,
+        "warrantyText": "Warranty: 12 months from commissioning or 18 months from supply, whichever is earlier.",
+        "validityDays": 15,
+        "validityText": "Validity: 15 days.",
+        "freightText": "Freight: included up to site.",
+        "freightIncluded": true,
+        "pfText": "Packing & forwarding: included.",
+        "pfIncluded": true,
+        "gstPct": 18
+      },
+      "techParams": [
+        {
+          "name": "Free air delivery",
+          "value": "500 cfm at 7.5 bar"
+        },
+        {
+          "name": "Working pressure",
+          "value": "7.5 bar"
+        },
+        {
+          "name": "Specific power",
+          "value": "18.6 kW/100 cfm"
+        },
+        {
+          "name": "Oil content at outlet",
+          "value": "Class 0"
+        },
+        {
+          "name": "Noise level",
+          "value": "71 dB(A)"
+        },
+        {
+          "name": "Pressure dew point",
+          "value": "+5 deg C"
+        },
+        {
+          "name": "Motor efficiency class",
+          "value": "IE3"
+        },
+        {
+          "name": "Motor enclosure",
+          "value": "IP54"
+        },
+        {
+          "name": "Receiver design code",
+          "value": "ASME Sec VIII Div 1"
+        },
+        {
+          "name": "Pipe material",
+          "value": "GI heavy class"
+        },
+        {
+          "name": "Controller",
+          "value": "Complied"
+        },
+        {
+          "name": "Flow meter accuracy",
+          "value": "±2 % of reading"
+        }
+      ],
+      "notes": [],
+      "method": "rules",
+      "confidence": 0.9,
+      "warnings": [],
+      "textChars": 3884
+    },
+    {
+      "id": "doc_6_lhqt",
+      "fileName": "06_Cover_Letter_Orion.docx",
+      "kind": "other",
+      "party": "Orion Pneumatics Pvt Ltd",
+      "date": "2026-11-01",
+      "currency": "INR",
+      "items": [],
+      "summary": {},
+      "terms": {},
+      "techParams": [],
+      "notes": [],
+      "method": "rules",
+      "confidence": 0.2,
+      "warnings": [],
+      "textChars": 519
+    },
+    {
+      "id": "doc_7_er4h",
+      "fileName": "07_Quote_Zenith_Prose.pdf",
+      "kind": "quotation",
+      "party": "Zenith Air Tech",
+      "ref": "ZAT/OFF/2026/52",
+      "currency": "INR",
+      "items": [],
+      "summary": {},
+      "terms": {
+        "paymentText": "Payment terms are 10% advance and the balance against delivery.",
+        "advancePct": 10,
+        "deliveryWeeks": 13,
+        "deliveryText": "Delivery will be within 13 weeks.",
+        "warrantyMonths": 24,
+        "warrantyText": "Warranty is 24 months from commissioning.",
+        "validityDays": 90,
+        "validityText": "This offer is valid for 90 days.",
+        "freightText": "Prices are FOR site, inclusive of freight and packing.",
+        "freightIncluded": true,
+        "pfText": "Prices are FOR site, inclusive of freight and packing.",
+        "pfIncluded": true,
+        "gstPct": 18
+      },
+      "techParams": [],
+      "notes": [],
+      "method": "rules",
+      "confidence": 0.4,
+      "warnings": [
+        "No priced line items found. Run AI extraction or check the file layout.",
+        "No technical particulars table found in this quotation."
+      ],
+      "textChars": 1013
+    },
+    {
+      "id": "doc_8_43kv",
+      "fileName": "TEST-CASES.md",
+      "kind": "boq",
+      "party": "Seven invented documents in five formats. Each file targets inputs that break si",
+      "date": "2026-12-16",
+      "currency": "INR",
+      "items": [],
+      "summary": {},
+      "terms": {
+        "freightText": "freight \"extra at actuals\" with no amount",
+        "freightIncluded": false,
+        "warrantyMonths": 3,
+        "warrantyText": "terms as prose (\"valid for 3 months\", \"warranty of 2 years\", \"60 days\")",
+        "validityDays": 90,
+        "validityText": "terms as prose (\"valid for 3 months\", \"warranty of 2 years\", \"60 days\")",
+        "paymentText": "25% advance",
+        "advancePct": 25,
+        "pfText": "advance 10%, delivery 14 weeks, warranty 24 months, validity 120 days, freight and P&F inclusive, GST 18%.",
+        "pfIncluded": true,
+        "pfPct": 10,
+        "gstPct": 18
+      },
+      "techParams": [],
+      "notes": [
+        "| 04_Quote_Nilgiri_Air.txt | Plain text | Pipe-separated tables; terms as prose (\"valid for 3 months\", \"warranty of 2 years\", \"60 days\"); 25% advance; item 9 left out and excluded in a note; an optional VSD alternate; \"Complied\" answers; no flow-meter accuracy value |",
+        "| 05_Quote_Orion_Pneumatics.pdf | PDF, 2 pages | Price table runs onto page 2 with no repeated header; long wrapped descriptions; filters priced as 1 \"Set\" against BOQ 4 Nos; pipe quantity 300 m against 250 m; sub-total overstated by Rs 50,000; IGST; offer dated 01-Nov with 15 days validity; five technical deviations |",
+        "- Kaveri: Conditional, one deviation (noise 75 dB(A) against max 72). Its ±1% accuracy is Compliant.",
+        "- Nilgiri: Conditional, flow-meter accuracy \"Not stated\" because it excluded item 9. IE4 shows as Exceeds."
+      ],
+      "method": "rules",
+      "confidence": 0.36,
+      "warnings": [
+        "No priced line items found. Run AI extraction or check the file layout."
+      ],
+      "textChars": 5153
+    }
+  ],
+  "baselineSource": "boq",
+  "estimateTotal": 10211000,
+  "vendors": [
+    {
+      "id": "V1",
+      "name": "Kaveri Compressors Pvt. Ltd.",
+      "fileName": "03_Quote_Kaveri_Compressors.csv",
+      "ref": "KCPL/Q/2026/311",
+      "date": "2026-12-02",
+      "quotedSubtotal": 9929500,
+      "correctedBasic": 9929500,
+      "arithmeticDelta": 0,
+      "pf": 0,
+      "freight": 148942.5,
+      "loadingMissing": 0,
+      "loadingQty": 0,
+      "discount": 198590,
+      "evaluatedCost": 9879852.5,
+      "gstPct": 18,
+      "gstAmount": 1778373.45,
+      "totalWithGst": 11658225.95,
+      "advanceCost": 22799.65961538462,
+      "extras": [],
+      "missingRefs": [],
+      "techScore": 91.7,
+      "deviations": 1,
+      "techStatus": "Conditional",
+      "termsScore": 50,
+      "termsChecks": [
+        {
+          "label": "Advance payment",
+          "ok": true,
+          "detail": "10% (max 10%)"
+        },
+        {
+          "label": "Delivery",
+          "ok": true,
+          "detail": "12 wk (req ≤ 14)"
+        },
+        {
+          "label": "Warranty",
+          "ok": false,
+          "detail": "18 months (req ≥ 24)"
+        },
+        {
+          "label": "Offer validity",
+          "ok": false,
+          "detail": "60 days (req ≥ 120)"
+        },
+        {
+          "label": "Freight",
+          "ok": false,
+          "detail": "Extra, amount not stated"
+        },
+        {
+          "label": "Packing & forwarding",
+          "ok": true,
+          "detail": "Included"
+        }
+      ],
+      "commercialScore": 94.7,
+      "combinedScore": 89.3,
+      "rank": 2,
+      "terms": {
+        "gstPct": 18,
+        "paymentText": "Terms: Payment 10% advance, balance against delivery",
+        "advancePct": 10,
+        "deliveryWeeks": 12,
+        "deliveryText": "Delivery 12 weeks from PO",
+        "warrantyMonths": 18,
+        "warrantyText": "Warranty 18 months from commissioning",
+        "validityDays": 60,
+        "validityText": "Validity 60 days",
+        "freightText": "Freight extra at actuals",
+        "freightIncluded": false,
+        "pfText": "Packing included",
+        "pfIncluded": true,
+        "pfPct": 10
+      }
+    },
+    {
+      "id": "V2",
+      "name": "NILGIRI AIR SYSTEMS LLP",
+      "fileName": "04_Quote_Nilgiri_Air.txt",
+      "ref": "NAS/2026/0091",
+      "date": "2026-11-28",
+      "quotedSubtotal": 9835500,
+      "correctedBasic": 9835500,
+      "arithmeticDelta": 0,
+      "pf": 0,
+      "freight": 147532.5,
+      "loadingMissing": 270000,
+      "loadingQty": 0,
+      "discount": 0,
+      "evaluatedCost": 10253032.5,
+      "gstPct": 18,
+      "gstAmount": 1796945.85,
+      "totalWithGst": 11779978.35,
+      "advanceCost": 42392.34591346154,
+      "extras": [
+        {
+          "ref": "11",
+          "description": "ALTERNATE: VSD compressor 500 cfm in lieu of item 1 (optional)",
+          "qty": 2,
+          "unit": "No",
+          "rate": 3950000,
+          "amount": 7900000,
+          "optional": true
+        }
+      ],
+      "missingRefs": [
+        "9"
+      ],
+      "techScore": 91.7,
+      "deviations": 0,
+      "techStatus": "Conditional",
+      "termsScore": 50,
+      "termsChecks": [
+        {
+          "label": "Advance payment",
+          "ok": false,
+          "detail": "25% (max 10%)"
+        },
+        {
+          "label": "Delivery",
+          "ok": true,
+          "detail": "8.6 wk (req ≤ 14)"
+        },
+        {
+          "label": "Warranty",
+          "ok": true,
+          "detail": "24 months (req ≥ 24)"
+        },
+        {
+          "label": "Offer validity",
+          "ok": false,
+          "detail": "90 days (req ≥ 120)"
+        },
+        {
+          "label": "Freight",
+          "ok": false,
+          "detail": "Extra, amount not stated"
+        },
+        {
+          "label": "Packing & forwarding",
+          "ok": true,
+          "detail": "Included"
+        }
+      ],
+      "commercialScore": 91.3,
+      "combinedScore": 87.3,
+      "rank": 3,
+      "terms": {
+        "validityDays": 90,
+        "validityText": "Our prices are valid for 3 months.",
+        "warrantyMonths": 24,
+        "warrantyText": "The compressors carry a warranty of 2 years from commissioning.",
+        "deliveryWeeks": 8.6,
+        "deliveryText": "Delivery: 60 days from receipt of PO with advance.",
+        "paymentText": "Payment: 25% advance along with PO, 75% against pro-forma invoice before dispatch.",
+        "advancePct": 25,
+        "freightText": "Freight and insurance extra at actuals.",
+        "freightIncluded": false,
+        "pfText": "P&F included.",
+        "pfIncluded": true,
+        "gstPct": 18
+      }
+    },
+    {
+      "id": "V3",
+      "name": "Orion Pneumatics Pvt Ltd",
+      "fileName": "05_Quote_Orion_Pneumatics.pdf",
+      "ref": "OPPL/26/Q-1488",
+      "date": "2026-11-01",
+      "quotedSubtotal": 9490600,
+      "correctedBasic": 9440600,
+      "arithmeticDelta": 50000,
+      "pf": 0,
+      "freight": 0,
+      "loadingMissing": 0,
+      "loadingQty": -82500,
+      "discount": 0,
+      "evaluatedCost": 9358100,
+      "gstPct": 18,
+      "gstAmount": 1699308,
+      "totalWithGst": 11139908,
+      "advanceCost": 17996.346153846156,
+      "extras": [],
+      "missingRefs": [],
+      "techScore": 54.2,
+      "deviations": 5,
+      "techStatus": "Not acceptable",
+      "termsScore": 66.7,
+      "termsChecks": [
+        {
+          "label": "Advance payment",
+          "ok": true,
+          "detail": "10% (max 10%)"
+        },
+        {
+          "label": "Delivery",
+          "ok": true,
+          "detail": "10 wk (req ≤ 14)"
+        },
+        {
+          "label": "Warranty",
+          "ok": false,
+          "detail": "12 months (req ≥ 24)"
+        },
+        {
+          "label": "Offer validity",
+          "ok": false,
+          "detail": "15 days (req ≥ 120)"
+        },
+        {
+          "label": "Freight",
+          "ok": true,
+          "detail": "Included"
+        },
+        {
+          "label": "Packing & forwarding",
+          "ok": true,
+          "detail": "Included"
+        }
+      ],
+      "commercialScore": 100,
+      "combinedScore": 82.9,
+      "rank": 1,
+      "terms": {
+        "paymentText": "Payment: 10% advance, 90% against delivery.",
+        "advancePct": 10,
+        "deliveryWeeks": 10,
+        "deliveryText": "Delivery: 10 weeks from PO.",
+        "warrantyMonths": 12,
+        "warrantyText": "Warranty: 12 months from commissioning or 18 months from supply, whichever is earlier.",
+        "validityDays": 15,
+        "validityText": "Validity: 15 days.",
+        "freightText": "Freight: included up to site.",
+        "freightIncluded": true,
+        "pfText": "Packing & forwarding: included.",
+        "pfIncluded": true,
+        "gstPct": 18
+      }
+    }
+  ],
+  "matrix": [
+    {
+      "ref": "1",
+      "description": "Oil-free screw air compressor 500 cfm @ 7.5 bar, 75 kW, IE3 motor",
+      "unit": "nos",
+      "qty": 2,
+      "estimateRate": 3200000,
+      "estimateAmount": 6400000,
+      "cells": {
+        "V1": {
+          "qty": 2,
+          "unit": "nos",
+          "rate": 3150000,
+          "amount": 6300000,
+          "statedAmount": 6300000,
+          "status": "ok"
+        },
+        "V2": {
+          "qty": 2,
+          "unit": "nos",
+          "rate": 3090000,
+          "amount": 6180000,
+          "statedAmount": 6180000,
+          "status": "ok"
+        },
+        "V3": {
+          "qty": 2,
+          "unit": "nos",
+          "rate": 2985000,
+          "amount": 5970000,
+          "statedAmount": 5970000,
+          "status": "ok",
+          "isL1": true
+        }
+      },
+      "l1AcceptableVendor": "V2",
+      "l1Vendor": "V3"
+    },
+    {
+      "ref": "2",
+      "description": "Refrigerated air dryer 600 cfm, pressure dew point +3 deg C",
+      "unit": "nos",
+      "qty": 2,
+      "estimateRate": 450000,
+      "estimateAmount": 900000,
+      "cells": {
+        "V1": {
+          "qty": 2,
+          "unit": "nos",
+          "rate": 440000,
+          "amount": 880000,
+          "statedAmount": 880000,
+          "status": "ok"
+        },
+        "V2": {
+          "qty": 2,
+          "unit": "nos",
+          "rate": 470000,
+          "amount": 940000,
+          "statedAmount": 940000,
+          "status": "ok"
+        },
+        "V3": {
+          "qty": 2,
+          "unit": "nos",
+          "rate": 420000,
+          "amount": 840000,
+          "statedAmount": 840000,
+          "status": "ok",
+          "isL1": true
+        }
+      },
+      "l1AcceptableVendor": "V1",
+      "l1Vendor": "V3"
+    },
+    {
+      "ref": "3",
+      "description": "Air receiver 5 m3, 10 bar design, IBR approved",
+      "unit": "nos",
+      "qty": 1,
+      "estimateRate": 380000,
+      "estimateAmount": 380000,
+      "cells": {
+        "V1": {
+          "qty": 1,
+          "unit": "nos",
+          "rate": 360000,
+          "amount": 360000,
+          "statedAmount": 360000,
+          "status": "ok"
+        },
+        "V2": {
+          "qty": 1,
+          "unit": "nos",
+          "rate": 395000,
+          "amount": 395000,
+          "statedAmount": 395000,
+          "status": "ok",
+          "outlier": true
+        },
+        "V3": {
+          "qty": 1,
+          "unit": "nos",
+          "rate": 340000,
+          "amount": 340000,
+          "statedAmount": 340000,
+          "status": "ok",
+          "isL1": true
+        }
+      },
+      "l1AcceptableVendor": "V1",
+      "l1Vendor": "V3"
+    },
+    {
+      "ref": "4",
+      "description": "Coalescing filter 0.01 micron, 600 cfm",
+      "unit": "nos",
+      "qty": 4,
+      "estimateRate": 65000,
+      "estimateAmount": 260000,
+      "cells": {
+        "V1": {
+          "qty": 4,
+          "unit": "nos",
+          "rate": 62000,
+          "amount": 248000,
+          "statedAmount": 248000,
+          "status": "ok"
+        },
+        "V2": {
+          "qty": 4,
+          "unit": "nos",
+          "rate": 70000,
+          "amount": 280000,
+          "statedAmount": 280000,
+          "status": "ok",
+          "outlier": true
+        },
+        "V3": {
+          "qty": 4,
+          "unit": "nos",
+          "rate": 59000,
+          "amount": 236000,
+          "statedAmount": 236000,
+          "status": "unit",
+          "isL1": true
+        }
+      },
+      "l1AcceptableVendor": "V1",
+      "l1Vendor": "V3"
+    },
+    {
+      "ref": "5",
+      "description": "Aluminium compressed air pipe 63 mm with fittings",
+      "unit": "m",
+      "qty": 250,
+      "estimateRate": 2100,
+      "estimateAmount": 525000,
+      "cells": {
+        "V1": {
+          "qty": 250,
+          "unit": "m",
+          "rate": 2050,
+          "amount": 512500,
+          "statedAmount": 512500,
+          "status": "ok"
+        },
+        "V2": {
+          "qty": 250,
+          "unit": "m",
+          "rate": 2250,
+          "amount": 562500,
+          "statedAmount": 562500,
+          "status": "ok",
+          "outlier": true
+        },
+        "V3": {
+          "qty": 300,
+          "unit": "m",
+          "rate": 1650,
+          "amount": 412500,
+          "statedAmount": 495000,
+          "status": "qty",
+          "isL1": true
+        }
+      },
+      "l1AcceptableVendor": "V1",
+      "l1Vendor": "V3"
+    },
+    {
+      "ref": "6",
+      "description": "Ball valve 63 mm",
+      "unit": "nos",
+      "qty": 20,
+      "estimateRate": 6500,
+      "estimateAmount": 130000,
+      "cells": {
+        "V1": {
+          "qty": 20,
+          "unit": "nos",
+          "rate": 6200,
+          "amount": 124000,
+          "statedAmount": 124000,
+          "status": "ok"
+        },
+        "V2": {
+          "qty": 20,
+          "unit": "nos",
+          "rate": 7000,
+          "amount": 140000,
+          "statedAmount": 140000,
+          "status": "ok",
+          "outlier": true
+        },
+        "V3": {
+          "qty": 20,
+          "unit": "nos",
+          "rate": 5900,
+          "amount": 118000,
+          "statedAmount": 118000,
+          "status": "ok",
+          "isL1": true
+        }
+      },
+      "l1AcceptableVendor": "V1",
+      "l1Vendor": "V3"
+    },
+    {
+      "ref": "7",
+      "description": "Non-return valve 80 mm",
+      "unit": "nos",
+      "qty": 2,
+      "estimateRate": 18000,
+      "estimateAmount": 36000,
+      "cells": {
+        "V1": {
+          "qty": 2,
+          "unit": "nos",
+          "rate": 17500,
+          "amount": 35000,
+          "statedAmount": 35000,
+          "status": "ok"
+        },
+        "V2": {
+          "qty": 2,
+          "unit": "nos",
+          "rate": 19000,
+          "amount": 38000,
+          "statedAmount": 38000,
+          "status": "ok"
+        },
+        "V3": {
+          "qty": 2,
+          "unit": "nos",
+          "rate": 16800,
+          "amount": 33600,
+          "statedAmount": 33600,
+          "status": "ok",
+          "isL1": true
+        }
+      },
+      "l1AcceptableVendor": "V1",
+      "l1Vendor": "V3"
+    },
+    {
+      "ref": "8",
+      "description": "Compressor master controller (sequencer) for 4 compressors",
+      "unit": "set",
+      "qty": 1,
+      "estimateRate": 550000,
+      "estimateAmount": 550000,
+      "cells": {
+        "V1": {
+          "qty": 1,
+          "unit": "set",
+          "rate": 520000,
+          "amount": 520000,
+          "statedAmount": 520000,
+          "status": "ok"
+        },
+        "V2": {
+          "qty": 1,
+          "unit": "set",
+          "rate": 580000,
+          "amount": 580000,
+          "statedAmount": 580000,
+          "status": "ok",
+          "outlier": true
+        },
+        "V3": {
+          "qty": 1,
+          "unit": "set",
+          "rate": 510000,
+          "amount": 510000,
+          "statedAmount": 510000,
+          "status": "ok",
+          "isL1": true
+        }
+      },
+      "l1AcceptableVendor": "V1",
+      "l1Vendor": "V3"
+    },
+    {
+      "ref": "9",
+      "description": "Thermal mass flow meter 80 mm, accuracy 1.5% of reading",
+      "unit": "nos",
+      "qty": 2,
+      "estimateRate": 140000,
+      "estimateAmount": 280000,
+      "cells": {
+        "V1": {
+          "qty": 2,
+          "unit": "nos",
+          "rate": 135000,
+          "amount": 270000,
+          "statedAmount": 270000,
+          "status": "ok"
+        },
+        "V2": {
+          "qty": null,
+          "unit": "",
+          "rate": null,
+          "amount": null,
+          "statedAmount": null,
+          "status": "missing"
+        },
+        "V3": {
+          "qty": 2,
+          "unit": "nos",
+          "rate": 129000,
+          "amount": 258000,
+          "statedAmount": 258000,
+          "status": "ok",
+          "isL1": true
+        }
+      },
+      "l1AcceptableVendor": "V1",
+      "l1Vendor": "V3"
+    },
+    {
+      "ref": "10",
+      "description": "Installation, testing and commissioning",
+      "unit": "lot",
+      "qty": 1,
+      "estimateRate": 750000,
+      "estimateAmount": 750000,
+      "cells": {
+        "V1": {
+          "qty": 1,
+          "unit": "lot",
+          "rate": 680000,
+          "amount": 680000,
+          "statedAmount": 680000,
+          "status": "ok"
+        },
+        "V2": {
+          "qty": 1,
+          "unit": "lot",
+          "rate": 720000,
+          "amount": 720000,
+          "statedAmount": 720000,
+          "status": "ok"
+        },
+        "V3": {
+          "qty": 1,
+          "unit": "lot",
+          "rate": 640000,
+          "amount": 640000,
+          "statedAmount": 640000,
+          "status": "ok",
+          "isL1": true
+        }
+      },
+      "l1AcceptableVendor": "V1",
+      "l1Vendor": "V3"
+    }
+  ],
+  "tech": [
+    {
+      "parameter": "Free air delivery",
+      "requirement": "Min. 500 cfm at 7.5 bar",
+      "cells": {
+        "V1": {
+          "offered": "500 cfm at 7.5 bar",
+          "status": "Compliant"
+        },
+        "V2": {
+          "offered": "505 cfm at 7.5 bar",
+          "status": "Compliant"
+        },
+        "V3": {
+          "offered": "500 cfm at 7.5 bar",
+          "status": "Compliant"
+        }
+      }
+    },
+    {
+      "parameter": "Working pressure",
+      "requirement": "7.5 bar(g)",
+      "cells": {
+        "V1": {
+          "offered": "7.5 bar",
+          "status": "Compliant"
+        },
+        "V2": {
+          "offered": "7.5 bar",
+          "status": "Compliant"
+        },
+        "V3": {
+          "offered": "7.5 bar",
+          "status": "Compliant"
+        }
+      }
+    },
+    {
+      "parameter": "Specific power",
+      "requirement": "Not exceeding 18 kW/100 cfm",
+      "cells": {
+        "V1": {
+          "offered": "17.8 kW/100 cfm",
+          "status": "Compliant"
+        },
+        "V2": {
+          "offered": "16.9 kW/100 cfm",
+          "status": "Compliant"
+        },
+        "V3": {
+          "offered": "18.6 kW/100 cfm",
+          "status": "Deviation",
+          "note": "Above maximum 18 kw/100"
+        }
+      }
+    },
+    {
+      "parameter": "Oil content at outlet",
+      "requirement": "Class 0 as per ISO 8573-1",
+      "cells": {
+        "V1": {
+          "offered": "Class 0",
+          "status": "Compliant"
+        },
+        "V2": {
+          "offered": "Class 0",
+          "status": "Compliant"
+        },
+        "V3": {
+          "offered": "Class 0",
+          "status": "Compliant"
+        }
+      }
+    },
+    {
+      "parameter": "Noise level",
+      "requirement": "Max. 72 dB(A) at 1 m",
+      "cells": {
+        "V1": {
+          "offered": "75 dB(A)",
+          "status": "Deviation",
+          "note": "Above maximum 72 db"
+        },
+        "V2": {
+          "offered": "70 dB(A)",
+          "status": "Compliant"
+        },
+        "V3": {
+          "offered": "71 dB(A)",
+          "status": "Compliant"
+        }
+      }
+    },
+    {
+      "parameter": "Pressure dew point",
+      "requirement": "+3 deg C or lower",
+      "cells": {
+        "V1": {
+          "offered": "+3 deg C",
+          "status": "Compliant"
+        },
+        "V2": {
+          "offered": "+3 deg C",
+          "status": "Compliant"
+        },
+        "V3": {
+          "offered": "+5 deg C",
+          "status": "Deviation",
+          "note": "Above maximum 3 deg"
+        }
+      }
+    },
+    {
+      "parameter": "Motor efficiency class",
+      "requirement": "IE3 or better",
+      "cells": {
+        "V1": {
+          "offered": "IE3",
+          "status": "Compliant"
+        },
+        "V2": {
+          "offered": "IE4",
+          "status": "Exceeds",
+          "note": "Better than specified"
+        },
+        "V3": {
+          "offered": "IE3",
+          "status": "Compliant"
+        }
+      }
+    },
+    {
+      "parameter": "Motor enclosure",
+      "requirement": "IP55 minimum",
+      "cells": {
+        "V1": {
+          "offered": "IP55",
+          "status": "Compliant"
+        },
+        "V2": {
+          "offered": "IP55",
+          "status": "Compliant"
+        },
+        "V3": {
+          "offered": "IP54",
+          "status": "Deviation",
+          "note": "Lower grade than required (IP55 minimum)"
+        }
+      }
+    },
+    {
+      "parameter": "Receiver design code",
+      "requirement": "IS 2825, IBR approved",
+      "cells": {
+        "V1": {
+          "offered": "IS 2825, IBR",
+          "status": "Compliant"
+        },
+        "V2": {
+          "offered": "IS 2825, IBR approved",
+          "status": "Compliant"
+        },
+        "V3": {
+          "offered": "ASME Sec VIII Div 1",
+          "status": "Review",
+          "note": "Differs from the specified value; confirm acceptability"
+        }
+      }
+    },
+    {
+      "parameter": "Pipe material",
+      "requirement": "Aluminium alloy, powder coated",
+      "cells": {
+        "V1": {
+          "offered": "Aluminium",
+          "status": "Compliant"
+        },
+        "V2": {
+          "offered": "Aluminium alloy, powder coated",
+          "status": "Compliant"
+        },
+        "V3": {
+          "offered": "GI heavy class",
+          "status": "Deviation",
+          "note": "Different type from the one specified"
+        }
+      }
+    },
+    {
+      "parameter": "Controller",
+      "requirement": "Sequencer for minimum 4 compressors",
+      "cells": {
+        "V1": {
+          "offered": "Sequencer, 6 compressors",
+          "status": "Exceeds",
+          "note": "Above the minimum"
+        },
+        "V2": {
+          "offered": "Complied",
+          "status": "Compliant",
+          "note": "Vendor confirmation only, no value given"
+        },
+        "V3": {
+          "offered": "Complied",
+          "status": "Compliant",
+          "note": "Vendor confirmation only, no value given"
+        }
+      }
+    },
+    {
+      "parameter": "Flow meter accuracy",
+      "requirement": "±1.5 % of reading or better",
+      "cells": {
+        "V1": {
+          "offered": "±1 % of reading",
+          "status": "Compliant"
+        },
+        "V2": {
+          "offered": "—",
+          "status": "Not stated",
+          "note": "Item 9 not quoted"
+        },
+        "V3": {
+          "offered": "±2 % of reading",
+          "status": "Deviation",
+          "note": "Above maximum 1.5 %"
+        }
+      }
+    }
+  ],
+  "discrepancies": [
+    {
+      "id": "D-001",
+      "severity": "High",
+      "category": "Technical",
+      "vendor": "Kaveri Compressors Pvt. Ltd.",
+      "item": "Noise level",
+      "finding": "Offered 75 dB(A) against requirement Max. 72 dB(A) at 1 m. Above maximum 72 db",
+      "action": "Seek compliance at no extra cost, or record a formal deviation with engineering approval."
+    },
+    {
+      "id": "D-002",
+      "severity": "High",
+      "category": "Technical",
+      "vendor": "Orion Pneumatics Pvt Ltd",
+      "item": "Specific power",
+      "finding": "Offered 18.6 kW/100 cfm against requirement Not exceeding 18 kW/100 cfm. Above maximum 18 kw/100",
+      "action": "Seek compliance at no extra cost, or record a formal deviation with engineering approval."
+    },
+    {
+      "id": "D-003",
+      "severity": "High",
+      "category": "Technical",
+      "vendor": "Orion Pneumatics Pvt Ltd",
+      "item": "Pressure dew point",
+      "finding": "Offered +5 deg C against requirement +3 deg C or lower. Above maximum 3 deg",
+      "action": "Seek compliance at no extra cost, or record a formal deviation with engineering approval."
+    },
+    {
+      "id": "D-004",
+      "severity": "High",
+      "category": "Technical",
+      "vendor": "Orion Pneumatics Pvt Ltd",
+      "item": "Motor enclosure",
+      "finding": "Offered IP54 against requirement IP55 minimum. Lower grade than required (IP55 minimum)",
+      "action": "Seek compliance at no extra cost, or record a formal deviation with engineering approval."
+    },
+    {
+      "id": "D-005",
+      "severity": "High",
+      "category": "Technical",
+      "vendor": "Orion Pneumatics Pvt Ltd",
+      "item": "Pipe material",
+      "finding": "Offered GI heavy class against requirement Aluminium alloy, powder coated. Different type from the one specified",
+      "action": "Seek compliance at no extra cost, or record a formal deviation with engineering approval."
+    },
+    {
+      "id": "D-006",
+      "severity": "High",
+      "category": "Technical",
+      "vendor": "Orion Pneumatics Pvt Ltd",
+      "item": "Flow meter accuracy",
+      "finding": "Offered ±2 % of reading against requirement ±1.5 % of reading or better. Above maximum 1.5 %",
+      "action": "Seek compliance at no extra cost, or record a formal deviation with engineering approval."
+    },
+    {
+      "id": "D-007",
+      "severity": "High",
+      "category": "Scope",
+      "vendor": "NILGIRI AIR SYSTEMS LLP",
+      "item": "9. Thermal mass flow meter 80 mm, accuracy 1.5…",
+      "finding": "Item not quoted. Loaded at 1,35,000/nos (highest other bid) = 2,70,000.",
+      "impact": 270000,
+      "action": "Ask the vendor to quote the item or confirm the exclusion in writing."
+    },
+    {
+      "id": "D-008",
+      "severity": "High",
+      "category": "Arithmetic",
+      "vendor": "Orion Pneumatics Pvt Ltd",
+      "finding": "Sub-total 94,90,600 does not equal the sum of line amounts 94,40,600.",
+      "impact": 50000,
+      "action": "Evaluate on the recomputed total; get written confirmation."
+    },
+    {
+      "id": "D-009",
+      "severity": "High",
+      "category": "Validity",
+      "vendor": "Orion Pneumatics Pvt Ltd",
+      "finding": "Offer dated 2026-11-01 with 15 days validity expired on 2026-11-16.",
+      "action": "Obtain a written validity extension before award; prices may be revised."
+    },
+    {
+      "id": "D-010",
+      "severity": "Medium",
+      "category": "Unit",
+      "vendor": "Orion Pneumatics Pvt Ltd",
+      "item": "4. Coalescing filter 0.01 micron, 600 cfm",
+      "finding": "Quoted 1 \"Set\" against BOQ 4 nos; units cannot be converted. Evaluated on the quoted amount 2,36,000 as covering the full BOQ quantity.",
+      "action": "Confirm in writing that the quoted amount covers the full BOQ quantity, or ask for a re-quote in the BOQ unit."
+    },
+    {
+      "id": "D-011",
+      "severity": "Medium",
+      "category": "Quantity",
+      "vendor": "Orion Pneumatics Pvt Ltd",
+      "item": "5. Aluminium compressed air pipe 63 mm with fi…",
+      "finding": "Quoted 300 m against BOQ 250 m (excess of 50).",
+      "impact": -82500,
+      "action": "Evaluate on BOQ quantity; confirm the rate applies to the BOQ quantity."
+    },
+    {
+      "id": "D-012",
+      "severity": "Medium",
+      "category": "Technical",
+      "vendor": "NILGIRI AIR SYSTEMS LLP",
+      "item": "Flow meter accuracy",
+      "finding": "No value offered for \"Flow meter accuracy\" (required ±1.5 % of reading or better). Item 9 not quoted",
+      "action": "Request the guaranteed value / data sheet."
+    },
+    {
+      "id": "D-013",
+      "severity": "Medium",
+      "category": "Rate",
+      "vendor": "NILGIRI AIR SYSTEMS LLP",
+      "item": "3. Air receiver 5 m3, 10 bar design, IBR appro…",
+      "finding": "Rate 3,95,000 is 12.9% above the median of other bids (3,50,000).",
+      "impact": 45000,
+      "action": "Negotiate towards the median rate or ask for a cost breakdown."
+    },
+    {
+      "id": "D-014",
+      "severity": "Medium",
+      "category": "Rate",
+      "vendor": "NILGIRI AIR SYSTEMS LLP",
+      "item": "4. Coalescing filter 0.01 micron, 600 cfm",
+      "finding": "Rate 70,000 is 15.7% above the median of other bids (60,500).",
+      "impact": 38000,
+      "action": "Negotiate towards the median rate or ask for a cost breakdown."
+    },
+    {
+      "id": "D-015",
+      "severity": "Medium",
+      "category": "Rate",
+      "vendor": "NILGIRI AIR SYSTEMS LLP",
+      "item": "5. Aluminium compressed air pipe 63 mm with fi…",
+      "finding": "Rate 2,250 is 21.6% above the median of other bids (1,850).",
+      "impact": 100000,
+      "action": "Negotiate towards the median rate or ask for a cost breakdown."
+    },
+    {
+      "id": "D-016",
+      "severity": "Medium",
+      "category": "Rate",
+      "vendor": "NILGIRI AIR SYSTEMS LLP",
+      "item": "6. Ball valve 63 mm",
+      "finding": "Rate 7,000 is 15.7% above the median of other bids (6,050).",
+      "impact": 19000,
+      "action": "Negotiate towards the median rate or ask for a cost breakdown."
+    },
+    {
+      "id": "D-017",
+      "severity": "Medium",
+      "category": "Rate",
+      "vendor": "NILGIRI AIR SYSTEMS LLP",
+      "item": "8. Compressor master controller (sequencer) fo…",
+      "finding": "Rate 5,80,000 is 12.6% above the median of other bids (5,15,000).",
+      "impact": 65000,
+      "action": "Negotiate towards the median rate or ask for a cost breakdown."
+    },
+    {
+      "id": "D-018",
+      "severity": "Medium",
+      "category": "Commercial",
+      "vendor": "Kaveri Compressors Pvt. Ltd.",
+      "finding": "Freight is extra but no amount is stated (\"Freight extra at actuals\"). Loaded at 1.5% of basic value = 1,48,943.",
+      "impact": 148942.5,
+      "action": "Ask for a firm freight amount or FOR-site pricing."
+    },
+    {
+      "id": "D-019",
+      "severity": "Medium",
+      "category": "Commercial",
+      "vendor": "Kaveri Compressors Pvt. Ltd.",
+      "finding": "Offer validity: 60 days (req ≥ 120) does not meet the specification.",
+      "action": "Ask the vendor to extend validity to cover the approval cycle."
+    },
+    {
+      "id": "D-020",
+      "severity": "Medium",
+      "category": "Commercial",
+      "vendor": "NILGIRI AIR SYSTEMS LLP",
+      "finding": "Freight is extra but no amount is stated (\"Freight and insurance extra at actuals.\"). Loaded at 1.5% of basic value = 1,47,533.",
+      "impact": 147532.5,
+      "action": "Ask for a firm freight amount or FOR-site pricing."
+    },
+    {
+      "id": "D-021",
+      "severity": "Medium",
+      "category": "Commercial",
+      "vendor": "NILGIRI AIR SYSTEMS LLP",
+      "finding": "Advance payment: 25% (max 10%) does not meet the specification.",
+      "action": "Negotiate advance down to the specified limit, backed by an advance bank guarantee."
+    },
+    {
+      "id": "D-022",
+      "severity": "Medium",
+      "category": "Commercial",
+      "vendor": "NILGIRI AIR SYSTEMS LLP",
+      "finding": "Offer validity: 90 days (req ≥ 120) does not meet the specification.",
+      "action": "Ask the vendor to extend validity to cover the approval cycle."
+    },
+    {
+      "id": "D-023",
+      "severity": "Medium",
+      "category": "Commercial",
+      "vendor": "Orion Pneumatics Pvt Ltd",
+      "finding": "Offer validity: 15 days (req ≥ 120) does not meet the specification.",
+      "action": "Ask the vendor to extend validity to cover the approval cycle."
+    },
+    {
+      "id": "D-024",
+      "severity": "Low",
+      "category": "Scope",
+      "vendor": "BOQ",
+      "item": "ALTERNATE (optional): variable speed drive comp…",
+      "finding": "Alternate / optional BOQ line kept out of the base evaluation.",
+      "action": "Compare alternate offers separately once the base award is clear."
+    },
+    {
+      "id": "D-025",
+      "severity": "Low",
+      "category": "Scope",
+      "vendor": "NILGIRI AIR SYSTEMS LLP",
+      "item": "ALTERNATE: VSD compressor 500 cfm in lieu of it…",
+      "finding": "Optional item not in the BOQ: 79,00,000 (excluded from evaluation).",
+      "action": "Decide whether the item is needed; use it as a negotiation lever if not."
+    },
+    {
+      "id": "D-026",
+      "severity": "Low",
+      "category": "Technical",
+      "vendor": "Orion Pneumatics Pvt Ltd",
+      "item": "Receiver design code",
+      "finding": "Offered ASME Sec VIII Div 1 against IS 2825, IBR approved: Differs from the specified value; confirm acceptability.",
+      "action": "Engineering to confirm acceptability."
+    },
+    {
+      "id": "D-027",
+      "severity": "Low",
+      "category": "Commercial",
+      "vendor": "Kaveri Compressors Pvt. Ltd.",
+      "finding": "Discount of 1,98,590 (2%) offered on the quoted total; deducted in evaluation.",
+      "action": "Make sure the purchase order carries the discount; confirm it is unconditional."
+    },
+    {
+      "id": "D-028",
+      "severity": "Low",
+      "category": "Commercial",
+      "vendor": "Kaveri Compressors Pvt. Ltd.",
+      "finding": "Warranty: 18 months (req ≥ 24) does not meet the specification.",
+      "action": "Negotiate compliance with the specified commercial conditions."
+    },
+    {
+      "id": "D-029",
+      "severity": "Low",
+      "category": "Commercial",
+      "vendor": "Kaveri Compressors Pvt. Ltd.",
+      "finding": "Freight: Extra, amount not stated does not meet the specification.",
+      "action": "Negotiate compliance with the specified commercial conditions."
+    },
+    {
+      "id": "D-030",
+      "severity": "Low",
+      "category": "Commercial",
+      "vendor": "NILGIRI AIR SYSTEMS LLP",
+      "finding": "Freight: Extra, amount not stated does not meet the specification.",
+      "action": "Negotiate compliance with the specified commercial conditions."
+    },
+    {
+      "id": "D-031",
+      "severity": "Low",
+      "category": "Commercial",
+      "vendor": "Orion Pneumatics Pvt Ltd",
+      "finding": "Warranty: 12 months (req ≥ 24) does not meet the specification.",
+      "action": "Negotiate compliance with the specified commercial conditions."
+    }
+  ],
+  "opportunities": [
+    {
+      "id": "O-1",
+      "type": "Negotiation",
+      "title": "Match the lowest technically eligible line rates",
+      "saving": 120000,
+      "confidence": "Medium",
+      "detail": "Use competing eligible bids as benchmarks: item 1 to 30,90,000 (NILGIRI AIR SYSTEMS LLP, saves 1,20,000)."
+    },
+    {
+      "id": "O-2",
+      "type": "Negotiation",
+      "title": "Stretch target from non-compliant bids",
+      "saving": 451400,
+      "confidence": "Low",
+      "detail": "Bids that failed technical evaluation still show where the market is on comparable items (valves, pipes, installation). Use them as a soft reference only; their pump prices reflect a lower specification."
+    },
+    {
+      "id": "O-3",
+      "type": "Commercial terms",
+      "title": "Ask for packing, forwarding and freight to be absorbed",
+      "saving": 148942.5,
+      "confidence": "Medium",
+      "detail": "The specification asks for FOR-site, inclusive prices. Kaveri Compressors Pvt. Ltd. adds freight 1,48,943."
+    },
+    {
+      "id": "O-4",
+      "type": "Award strategy",
+      "title": "Split award by lowest eligible line price (alternative)",
+      "saving": 120000,
+      "confidence": "Low",
+      "detail": "NILGIRI AIR SYSTEMS LLP: items 1 | Kaveri Compressors Pvt. Ltd.: items 2, 3, 4, 5, 6, 7, 8, 9, 10. Splits single-point responsibility for performance guarantees; consider only for loosely coupled items (pipes, valves, instruments). Not additive with negotiation savings."
+    },
+    {
+      "id": "O-5",
+      "type": "Scope",
+      "title": "Decide on optional item from NILGIRI AIR SYSTEMS LLP",
+      "saving": 0,
+      "confidence": "Low",
+      "detail": "\"ALTERNATE: VSD compressor 500 cfm in lieu of item 1 (optional)\" at 79,00,000. If spares are needed, ask the recommended vendor for a matching offer or bundle it as a negotiation lever."
+    }
+  ],
+  "recommendation": {
+    "vendorId": "V1",
+    "lowestEvaluatedId": "V3",
+    "lowestAcceptableId": "V1",
+    "headline": "Recommend Kaveri Compressors Pvt. Ltd. at 98,79,853 (ex-GST, evaluated), subject to conditions.",
+    "reasons": [
+      "Highest techno-commercial score 89.3/100 (commercial 94.7, technical 91.7, terms 50; weights 60/30/10).",
+      "Evaluated cost 98,79,853 ex-GST, rank L2 of 3.",
+      "Orion Pneumatics Pvt Ltd is L1 at 93,58,100 but is technically not acceptable (5 deviations)."
+    ],
+    "conditions": [
+      "Bring warranty in line with the specification (offered: 18 months (req ≥ 24)).",
+      "Bring offer validity in line with the specification (offered: 60 days (req ≥ 120)).",
+      "Bring freight in line with the specification (offered: Extra, amount not stated).",
+      "Resolve Noise level: offered 75 dB(A), required Max. 72 dB(A) at 1 m."
+    ]
+  }
+}

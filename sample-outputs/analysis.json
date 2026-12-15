@@ -1,0 +1,2058 @@
+{
+  "generatedAt": "2026-12-15T22:15:35.889Z",
+  "settings": {
+    "currency": "INR",
+    "analysisDate": "2026-12-16",
+    "weights": {
+      "commercial": 60,
+      "technical": 30,
+      "terms": 10
+    },
+    "outlierPct": 12,
+    "estimateVariancePct": 10,
+    "costOfCapitalPct": 10,
+    "maxDeviationsForConditional": 2,
+    "defaultGstPct": 18,
+    "missingItemLoading": "max",
+    "unstatedFreightPct": 1.5
+  },
+  "project": {
+    "name": "ETP Pump House Package - Plant 2, Chakan",
+    "ref": "RFQ/ETP/2026/118",
+    "client": "Sahyadri Auto Components Ltd (fictional)"
+  },
+  "documents": [
+    {
+      "id": "doc_1_uxfe",
+      "fileName": "01_Technical_Specification.pdf",
+      "kind": "specification",
+      "party": "Technical Specification and Scope of Work",
+      "ref": "RFQ/ETP/2026/118",
+      "date": "2026-10-05",
+      "currency": "INR",
+      "items": [
+        {
+          "ref": "1",
+          "description": "Horizontal centrifugal pump, back pull-out, 150 m3/h @ 32 m head, SS316 impeller, with 22 kW IE3 motor",
+          "qty": 4,
+          "unit": "Nos",
+          "rate": null,
+          "amount": null
+        },
+        {
+          "ref": "2",
+          "description": "Submersible sludge pump 40 m3/h @ 15 m head, 7.5 kW",
+          "qty": 2,
+          "unit": "Nos",
+          "rate": null,
+          "amount": null
+        },
+        {
+          "ref": "3",
+          "description": "Chemical dosing pump, diaphragm type, 0-100 LPH, PVDF head",
+          "qty": 6,
+          "unit": "Nos",
+          "rate": null,
+          "amount": null
+        },
+        {
+          "ref": "4",
+          "description": "Motor Control Centre (MCC) 415 V, 12 feeders, IP54, with VFD for 4 main pumps",
+          "qty": 1,
+          "unit": "Set",
+          "rate": null,
+          "amount": null
+        },
+        {
+          "ref": "5",
+          "description": "Ductile iron pipe DN200 K9 class with fittings",
+          "qty": 120,
+          "unit": "m",
+          "rate": null,
+          "amount": null
+        },
+        {
+          "ref": "6",
+          "description": "Butterfly valve DN200 PN16, CI body, SS316 disc",
+          "qty": 12,
+          "unit": "Nos",
+          "rate": null,
+          "amount": null
+        },
+        {
+          "ref": "7",
+          "description": "Non-return valve DN200 dual plate PN16",
+          "qty": 4,
+          "unit": "Nos",
+          "rate": null,
+          "amount": null
+        },
+        {
+          "ref": "8",
+          "description": "Electromagnetic flow meter DN200, accuracy 0.5%",
+          "qty": 2,
+          "unit": "Nos",
+          "rate": null,
+          "amount": null
+        },
+        {
+          "ref": "9",
+          "description": "Ultrasonic level transmitter 0-6 m range",
+          "qty": 4,
+          "unit": "Nos",
+          "rate": null,
+          "amount": null
+        },
+        {
+          "ref": "10",
+          "description": "Installation, testing and commissioning",
+          "qty": 1,
+          "unit": "Lot",
+          "rate": null,
+          "amount": null
+        }
+      ],
+      "summary": {},
+      "terms": {
+        "paymentText": "Payment terms: 10% advance against bank guarantee, 80% against delivery, 10% after commissioning.",
+        "advancePct": 10,
+        "deliveryWeeks": 12,
+        "deliveryText": "Delivery: within 12 weeks from date of purchase order.",
+        "warrantyMonths": 18,
+        "warrantyText": "Warranty: minimum 18 months from date of commissioning.",
+        "validityDays": 90,
+        "validityText": "Offer validity: minimum 90 days from date of quotation.",
+        "freightText": "Price basis: firm prices, FOR site Chakan, freight and packing inclusive.",
+        "freightIncluded": true,
+        "pfText": "Price basis: firm prices, FOR site Chakan, freight and packing inclusive.",
+        "pfIncluded": true,
+        "gstPct": 18,
+        "ldText": "Liquidated damages: 0.5% per week of delay, maximum 5% of order value."
+      },
+      "techParams": [
+        {
+          "name": "Rated flow",
+          "value": ">= 150 m3/h"
+        },
+        {
+          "name": "Rated head",
+          "value": ">= 32 m"
+        },
+        {
+          "name": "Pump efficiency at duty point",
+          "value": ">= 78 %"
+        },
+        {
+          "name": "Pump speed",
+          "value": "<= 1500 rpm"
+        },
+        {
+          "name": "NPSH required",
+          "value": "<= 4.5 m"
+        },
+        {
+          "name": "Impeller material",
+          "value": "SS316"
+        },
+        {
+          "name": "Casing material",
+          "value": "CI FG260 or better"
+        },
+        {
+          "name": "Mechanical seal",
+          "value": "Cartridge type"
+        },
+        {
+          "name": "Motor efficiency class",
+          "value": "IE3 or better"
+        },
+        {
+          "name": "Motor protection",
+          "value": "IP55 or better"
+        },
+        {
+          "name": "Insulation class",
+          "value": "Class F"
+        },
+        {
+          "name": "MCC enclosure",
+          "value": "IP54 or better"
+        },
+        {
+          "name": "Flow meter accuracy",
+          "value": "<= 0.5 %"
+        },
+        {
+          "name": "Valve pressure rating",
+          "value": "PN16"
+        }
+      ],
+      "notes": [],
+      "project": "ETP Pump House Package - Plant 2, Chakan",
+      "client": "Sahyadri Auto Components Ltd (fictional)",
+      "method": "rules",
+      "confidence": 0.85,
+      "warnings": [],
+      "textChars": 2380
+    },
+    {
+      "id": "doc_2_49gz",
+      "fileName": "02_BOQ.xlsx",
+      "kind": "boq",
+      "party": "BILL OF QUANTITIES",
+      "ref": "RFQ/ETP/2026/118",
+      "currency": "INR",
+      "items": [
+        {
+          "ref": "1",
+          "description": "Horizontal centrifugal pump, back pull-out, 150 m3/h @ 32 m head, SS316 impeller, with 22 kW IE3 motor",
+          "qty": 4,
+          "unit": "Nos",
+          "rate": 285000,
+          "amount": 1140000
+        },
+        {
+          "ref": "2",
+          "description": "Submersible sludge pump 40 m3/h @ 15 m head, 7.5 kW",
+          "qty": 2,
+          "unit": "Nos",
+          "rate": 165000,
+          "amount": 330000
+        },
+        {
+          "ref": "3",
+          "description": "Chemical dosing pump, diaphragm type, 0-100 LPH, PVDF head",
+          "qty": 6,
+          "unit": "Nos",
+          "rate": 48000,
+          "amount": 288000
+        },
+        {
+          "ref": "4",
+          "description": "Motor Control Centre (MCC) 415 V, 12 feeders, IP54, with VFD for 4 main pumps",
+          "qty": 1,
+          "unit": "Set",
+          "rate": 1850000,
+          "amount": 1850000
+        },
+        {
+          "ref": "5",
+          "description": "Ductile iron pipe DN200 K9 class with fittings",
+          "qty": 120,
+          "unit": "m",
+          "rate": 4200,
+          "amount": 504000
+        },
+        {
+          "ref": "6",
+          "description": "Butterfly valve DN200 PN16, CI body, SS316 disc",
+          "qty": 12,
+          "unit": "Nos",
+          "rate": 22500,
+          "amount": 270000
+        },
+        {
+          "ref": "7",
+          "description": "Non-return valve DN200 dual plate PN16",
+          "qty": 4,
+          "unit": "Nos",
+          "rate": 28000,
+          "amount": 112000
+        },
+        {
+          "ref": "8",
+          "description": "Electromagnetic flow meter DN200, accuracy 0.5%",
+          "qty": 2,
+          "unit": "Nos",
+          "rate": 135000,
+          "amount": 270000
+        },
+        {
+          "ref": "9",
+          "description": "Ultrasonic level transmitter 0-6 m range",
+          "qty": 3,
+          "unit": "Nos",
+          "rate": 62000,
+          "amount": 186000
+        },
+        {
+          "ref": "10",
+          "description": "Installation, testing and commissioning",
+          "qty": 1,
+          "unit": "Lot",
+          "rate": 650000,
+          "amount": 650000
+        }
+      ],
+      "summary": {
+        "subtotal": 5600000
+      },
+      "terms": {},
+      "techParams": [],
+      "notes": [],
+      "project": "ETP Pump House Package - Plant 2, Chakan",
+      "method": "rules",
+      "confidence": 0.7,
+      "warnings": [],
+      "textChars": 1073
+    },
+    {
+      "id": "doc_3_k732",
+      "fileName": "03_Quotation_Apex_Fluid.pdf",
+      "kind": "quotation",
+      "party": "Apex Fluid Systems Pvt Ltd",
+      "ref": "AFS/Q/2611/0417",
+      "date": "2026-11-20",
+      "currency": "INR",
+      "items": [
+        {
+          "ref": "1",
+          "description": "Horizontal centrifugal pump, back pull-out, 150 m3/h @ 32 m head, SS316 impeller, with 22 kW IE3 motor",
+          "qty": 4,
+          "unit": "Nos",
+          "rate": 272000,
+          "amount": 1088000
+        },
+        {
+          "ref": "2",
+          "description": "Submersible sludge pump 40 m3/h @ 15 m head, 7.5 kW",
+          "qty": 2,
+          "unit": "Nos",
+          "rate": 158000,
+          "amount": 316000
+        },
+        {
+          "ref": "3",
+          "description": "Chemical dosing pump, diaphragm type, 0-100 LPH, PVDF head",
+          "qty": 6,
+          "unit": "Nos",
+          "rate": 46500,
+          "amount": 279000
+        },
+        {
+          "ref": "4",
+          "description": "Motor Control Centre (MCC) 415 V, 12 feeders, IP54, with VFD for 4 main pumps",
+          "qty": 1,
+          "unit": "Set",
+          "rate": 1940000,
+          "amount": 1940000
+        },
+        {
+          "ref": "5",
+          "description": "Ductile iron pipe DN200 K9 class with fittings",
+          "qty": 120,
+          "unit": "m",
+          "rate": 3950,
+          "amount": 474000
+        },
+        {
+          "ref": "6",
+          "description": "Butterfly valve DN200 PN16, CI body, SS316 disc",
+          "qty": 12,
+          "unit": "Nos",
+          "rate": 21800,
+          "amount": 271600
+        },
+        {
+          "ref": "7",
+          "description": "Non-return valve DN200 dual plate PN16",
+          "qty": 4,
+          "unit": "Nos",
+          "rate": 26500,
+          "amount": 106000
+        },
+        {
+          "ref": "8",
+          "description": "Electromagnetic flow meter DN200, accuracy 0.5%",
+          "qty": 2,
+          "unit": "Nos",
+          "rate": 128000,
+          "amount": 256000
+        },
+        {
+          "ref": "9",
+          "description": "Ultrasonic level transmitter 0-6 m range",
+          "qty": 3,
+          "unit": "Nos",
+          "rate": 58500,
+          "amount": 175500
+        },
+        {
+          "ref": "10",
+          "description": "Installation, testing and commissioning",
+          "qty": 1,
+          "unit": "Lot",
+          "rate": 620000,
+          "amount": 620000
+        }
+      ],
+      "summary": {
+        "subtotal": 5526100,
+        "pfPct": 1,
+        "pfAmount": 55261,
+        "freightIncluded": true,
+        "gstPct": 18,
+        "gstAmount": 1004645,
+        "grandTotal": 6586006
+      },
+      "terms": {
+        "pfText": "Packing & Forwarding @ 1%  55,261",
+        "pfPct": 1,
+        "freightText": "Freight  Included",
+        "freightIncluded": true,
+        "gstPct": 18,
+        "paymentText": "Payment terms: 10% advance against ABG, 80% against delivery, 10% after commissioning.",
+        "advancePct": 10,
+        "deliveryWeeks": 12,
+        "deliveryText": "Delivery: 10-12 weeks from date of PO.",
+        "warrantyMonths": 18,
+        "warrantyText": "Warranty: 18 months from date of commissioning.",
+        "validityDays": 90,
+        "validityText": "Validity: 90 days from date of quotation.",
+        "pfIncluded": false
+      },
+      "techParams": [
+        {
+          "name": "Rated flow",
+          "value": "150 m3/h"
+        },
+        {
+          "name": "Rated head",
+          "value": "33 m"
+        },
+        {
+          "name": "Pump efficiency at duty point",
+          "value": "79 %"
+        },
+        {
+          "name": "Pump speed",
+          "value": "1475 rpm"
+        },
+        {
+          "name": "NPSH required",
+          "value": "4.2 m"
+        },
+        {
+          "name": "Impeller material",
+          "value": "SS316"
+        },
+        {
+          "name": "Casing material",
+          "value": "CI FG260"
+        },
+        {
+          "name": "Mechanical seal",
+          "value": "Cartridge type"
+        },
+        {
+          "name": "Motor efficiency class",
+          "value": "IE3"
+        },
+        {
+          "name": "Motor protection",
+          "value": "IP55"
+        },
+        {
+          "name": "Insulation class",
+          "value": "Class F"
+        },
+        {
+          "name": "MCC enclosure",
+          "value": "IP54"
+        },
+        {
+          "name": "Flow meter accuracy",
+          "value": "0.5 %"
+        },
+        {
+          "name": "Valve pressure rating",
+          "value": "PN16"
+        }
+      ],
+      "notes": [],
+      "method": "rules",
+      "confidence": 1,
+      "warnings": [],
+      "textChars": 2165
+    },
+    {
+      "id": "doc_4_gyx2",
+      "fileName": "04_Quotation_Bharat_Pumps.xlsx",
+      "kind": "quotation",
+      "party": "Bharat Pumps & Controls",
+      "ref": "BPC/2026/ETP/882",
+      "date": "2026-10-28",
+      "currency": "INR",
+      "items": [
+        {
+          "ref": "1",
+          "description": "Horizontal centrifugal pump 150 m3/h @ 32 m, SS304 impeller, 22 kW IE2 motor",
+          "qty": 4,
+          "unit": "Nos",
+          "rate": 248000,
+          "amount": 992000
+        },
+        {
+          "ref": "2",
+          "description": "Submersible sludge pump 40 m3/h @ 15 m head, 7.5 kW",
+          "qty": 2,
+          "unit": "Nos",
+          "rate": 149000,
+          "amount": 298000
+        },
+        {
+          "ref": "3",
+          "description": "Chemical dosing pump, diaphragm type, 0-100 LPH, PVDF head",
+          "qty": 6,
+          "unit": "Nos",
+          "rate": 52000,
+          "amount": 312000
+        },
+        {
+          "ref": "4",
+          "description": "Motor Control Centre (MCC) 415 V, 12 feeders, IP54, with VFD for 4 main pumps",
+          "qty": 1,
+          "unit": "Set",
+          "rate": 1720000,
+          "amount": 1720000
+        },
+        {
+          "ref": "5",
+          "description": "Ductile iron pipe DN200 K9 class with fittings",
+          "qty": 100,
+          "unit": "m",
+          "rate": 3800,
+          "amount": 380000
+        },
+        {
+          "ref": "6",
+          "description": "Butterfly valve DN200 PN16, CI body, SS316 disc",
+          "qty": 12,
+          "unit": "Nos",
+          "rate": 19900,
+          "amount": 238800
+        },
+        {
+          "ref": "7",
+          "description": "Non-return valve DN200 dual plate PN16",
+          "qty": 4,
+          "unit": "Nos",
+          "rate": 24000,
+          "amount": 96000
+        },
+        {
+          "ref": "9",
+          "description": "Ultrasonic level transmitter 0-6 m range",
+          "qty": 3,
+          "unit": "Nos",
+          "rate": 61000,
+          "amount": 183000
+        },
+        {
+          "ref": "10",
+          "description": "Installation, testing and commissioning",
+          "qty": 1,
+          "unit": "Lot",
+          "rate": 510000,
+          "amount": 510000
+        }
+      ],
+      "summary": {
+        "subtotal": 4729800,
+        "pfPct": 2,
+        "pfAmount": 94596,
+        "freightAmount": 120000,
+        "freightIncluded": false,
+        "gstPct": 18,
+        "gstAmount": 889991
+      },
+      "terms": {
+        "pfText": "P&F @ 2%  94596",
+        "pfPct": 2,
+        "freightText": "Freight (extra, lump sum)  120000",
+        "freightIncluded": false,
+        "freightAmount": 120000,
+        "gstPct": 18,
+        "paymentText": "Payment terms: 30% advance with PO, balance 70% against proforma invoice before dispatch",
+        "advancePct": 30,
+        "deliveryWeeks": 16,
+        "deliveryText": "Delivery: 16 weeks from receipt of advance",
+        "warrantyMonths": 12,
+        "warrantyText": "Warranty: 12 months from date of commissioning",
+        "validityDays": 30,
+        "validityText": "Validity: 30 days",
+        "pfIncluded": false
+      },
+      "techParams": [
+        {
+          "name": "Rated flow",
+          "value": "150 m3/h"
+        },
+        {
+          "name": "Rated head",
+          "value": "32 m"
+        },
+        {
+          "name": "Pump efficiency at duty point",
+          "value": "76 %"
+        },
+        {
+          "name": "Pump speed",
+          "value": "2900 rpm"
+        },
+        {
+          "name": "NPSH required",
+          "value": "5.1 m"
+        },
+        {
+          "name": "Impeller material",
+          "value": "SS304"
+        },
+        {
+          "name": "Casing material",
+          "value": "CI FG260"
+        },
+        {
+          "name": "Mechanical seal",
+          "value": "Gland packing"
+        },
+        {
+          "name": "Motor efficiency class",
+          "value": "IE2"
+        },
+        {
+          "name": "Motor protection",
+          "value": "IP55"
+        },
+        {
+          "name": "Insulation class",
+          "value": "Class F"
+        },
+        {
+          "name": "MCC enclosure",
+          "value": "IP54"
+        },
+        {
+          "name": "Valve pressure rating",
+          "value": "PN16"
+        }
+      ],
+      "notes": [
+        "Note: Electromagnetic flow meters not in our scope - to be supplied by client."
+      ],
+      "client": "Sahyadri Auto Components Ltd (fictional)",
+      "method": "rules",
+      "confidence": 1,
+      "warnings": [],
+      "textChars": 1814
+    },
+    {
+      "id": "doc_5_mpje",
+      "fileName": "05_Quotation_Coastal_Eng.docx",
+      "kind": "quotation",
+      "party": "Coastal Engineering Works",
+      "ref": "CEW/OF/26/1193",
+      "date": "2026-11-25",
+      "currency": "INR",
+      "items": [
+        {
+          "ref": "1",
+          "description": "Horizontal centrifugal pump, back pull-out, 150 m3/h @ 32 m head, SS316 impeller, with 22 kW IE3 motor",
+          "qty": 4,
+          "unit": "Nos",
+          "rate": 279000,
+          "amount": 1116000
+        },
+        {
+          "ref": "2",
+          "description": "Submersible sludge pump 40 m3/h @ 15 m head, 7.5 kW",
+          "qty": 2,
+          "unit": "Nos",
+          "rate": 161000,
+          "amount": 322000
+        },
+        {
+          "ref": "3",
+          "description": "Chemical dosing pump, diaphragm type, 0-100 LPH, PVDF head",
+          "qty": 6,
+          "unit": "Nos",
+          "rate": 44000,
+          "amount": 264000
+        },
+        {
+          "ref": "4",
+          "description": "Motor Control Centre (MCC) 415 V, 12 feeders, IP54, with VFD for 4 main pumps",
+          "qty": 1,
+          "unit": "Set",
+          "rate": 1810000,
+          "amount": 1810000
+        },
+        {
+          "ref": "5",
+          "description": "DI pipe DN200 K9 with fittings (6 m lengths)",
+          "qty": 20,
+          "unit": "Length (6 m)",
+          "rate": 24600,
+          "amount": 492000
+        },
+        {
+          "ref": "6",
+          "description": "Butterfly valve DN200 PN16, CI body, SS316 disc",
+          "qty": 12,
+          "unit": "Nos",
+          "rate": 23900,
+          "amount": 286800
+        },
+        {
+          "ref": "7",
+          "description": "Non-return valve DN200 dual plate PN16",
+          "qty": 4,
+          "unit": "Nos",
+          "rate": 27500,
+          "amount": 110000
+        },
+        {
+          "ref": "8",
+          "description": "Electromagnetic flow meter DN200, accuracy 0.5%",
+          "qty": 2,
+          "unit": "Nos",
+          "rate": 124000,
+          "amount": 248000
+        },
+        {
+          "ref": "9",
+          "description": "Ultrasonic level transmitter 0-6 m range",
+          "qty": 3,
+          "unit": "Nos",
+          "rate": 56000,
+          "amount": 168000
+        },
+        {
+          "ref": "10",
+          "description": "Installation, testing and commissioning",
+          "qty": 1,
+          "unit": "Lot",
+          "rate": 690000,
+          "amount": 690000
+        },
+        {
+          "ref": "11",
+          "description": "Recommended spares for 2 years operation (optional)",
+          "qty": 1,
+          "unit": "Lot",
+          "rate": 145000,
+          "amount": 145000,
+          "optional": true
+        }
+      ],
+      "summary": {
+        "subtotal": 5506800,
+        "gstPct": 12,
+        "gstAmount": 660816,
+        "grandTotal": 6167616
+      },
+      "terms": {
+        "gstPct": 12,
+        "paymentText": "Payment terms: 20% advance, 70% on delivery, 10% after commissioning",
+        "advancePct": 20,
+        "deliveryWeeks": 12,
+        "deliveryText": "Delivery: 12 weeks from PO",
+        "warrantyMonths": 24,
+        "warrantyText": "Warranty: 24 months from commissioning",
+        "validityDays": 60,
+        "validityText": "Validity: 60 days",
+        "freightText": "Freight: inclusive, FOR site",
+        "freightIncluded": true,
+        "pfText": "Packing & forwarding: inclusive",
+        "pfIncluded": true
+      },
+      "techParams": [
+        {
+          "name": "Rated flow",
+          "value": "155 m3/h"
+        },
+        {
+          "name": "Rated head",
+          "value": "32 m"
+        },
+        {
+          "name": "Pump efficiency at duty point",
+          "value": "80 %"
+        },
+        {
+          "name": "Pump speed",
+          "value": "1470 rpm"
+        },
+        {
+          "name": "NPSH required",
+          "value": "4.0 m"
+        },
+        {
+          "name": "Impeller material",
+          "value": "SS316"
+        },
+        {
+          "name": "Casing material",
+          "value": "SG iron"
+        },
+        {
+          "name": "Mechanical seal",
+          "value": "Cartridge type"
+        },
+        {
+          "name": "Motor efficiency class",
+          "value": "IE3"
+        },
+        {
+          "name": "Motor protection",
+          "value": "IP55"
+        },
+        {
+          "name": "Insulation class",
+          "value": "Class F"
+        },
+        {
+          "name": "MCC enclosure",
+          "value": "IP42"
+        },
+        {
+          "name": "Flow meter accuracy",
+          "value": "0.5 %"
+        },
+        {
+          "name": "Valve pressure rating",
+          "value": "PN16"
+        }
+      ],
+      "notes": [],
+      "method": "rules",
+      "confidence": 1,
+      "warnings": [],
+      "textChars": 2023
+    }
+  ],
+  "baselineSource": "boq",
+  "estimateTotal": 5600000,
+  "vendors": [
+    {
+      "id": "V1",
+      "name": "Apex Fluid Systems Pvt Ltd",
+      "fileName": "03_Quotation_Apex_Fluid.pdf",
+      "ref": "AFS/Q/2611/0417",
+      "date": "2026-11-20",
+      "quotedSubtotal": 5526100,
+      "correctedBasic": 5516100,
+      "arithmeticDelta": 10000,
+      "pf": 55161,
+      "freight": 0,
+      "loadingMissing": 0,
+      "loadingQty": 0,
+      "discount": 0,
+      "evaluatedCost": 5571261,
+      "gstPct": 18,
+      "gstAmount": 1002826.98,
+      "totalWithGst": 6574087.98,
+      "advanceCost": 12856.756153846154,
+      "extras": [],
+      "missingRefs": [],
+      "techScore": 100,
+      "deviations": 0,
+      "techStatus": "Acceptable",
+      "termsScore": 83.3,
+      "termsChecks": [
+        {
+          "label": "Advance payment",
+          "ok": true,
+          "detail": "10% (max 10%)"
+        },
+        {
+          "label": "Delivery",
+          "ok": true,
+          "detail": "12 wk (req ≤ 12)"
+        },
+        {
+          "label": "Warranty",
+          "ok": true,
+          "detail": "18 months (req ≥ 18)"
+        },
+        {
+          "label": "Offer validity",
+          "ok": true,
+          "detail": "90 days (req ≥ 90)"
+        },
+        {
+          "label": "Freight",
+          "ok": true,
+          "detail": "Included"
+        },
+        {
+          "label": "Packing & forwarding",
+          "ok": false,
+          "detail": "Extra 1%"
+        }
+      ],
+      "commercialScore": 94.7,
+      "combinedScore": 95.2,
+      "rank": 3,
+      "terms": {
+        "pfText": "Packing & Forwarding @ 1%  55,261",
+        "pfPct": 1,
+        "freightText": "Freight  Included",
+        "freightIncluded": true,
+        "gstPct": 18,
+        "paymentText": "Payment terms: 10% advance against ABG, 80% against delivery, 10% after commissioning.",
+        "advancePct": 10,
+        "deliveryWeeks": 12,
+        "deliveryText": "Delivery: 10-12 weeks from date of PO.",
+        "warrantyMonths": 18,
+        "warrantyText": "Warranty: 18 months from date of commissioning.",
+        "validityDays": 90,
+        "validityText": "Validity: 90 days from date of quotation.",
+        "pfIncluded": false
+      }
+    },
+    {
+      "id": "V2",
+      "name": "Bharat Pumps & Controls",
+      "fileName": "04_Quotation_Bharat_Pumps.xlsx",
+      "ref": "BPC/2026/ETP/882",
+      "date": "2026-10-28",
+      "quotedSubtotal": 4729800,
+      "correctedBasic": 4729800,
+      "arithmeticDelta": 0,
+      "pf": 94596,
+      "freight": 120000,
+      "loadingMissing": 256000,
+      "loadingQty": 76000,
+      "discount": 0,
+      "evaluatedCost": 5276396,
+      "gstPct": 18,
+      "gstAmount": 889991.28,
+      "totalWithGst": 5834387.28,
+      "advanceCost": 48705.19384615385,
+      "extras": [],
+      "missingRefs": [
+        "8"
+      ],
+      "techScore": 50,
+      "deviations": 6,
+      "techStatus": "Not acceptable",
+      "termsScore": 0,
+      "termsChecks": [
+        {
+          "label": "Advance payment",
+          "ok": false,
+          "detail": "30% (max 10%)"
+        },
+        {
+          "label": "Delivery",
+          "ok": false,
+          "detail": "16 wk (req ≤ 12)"
+        },
+        {
+          "label": "Warranty",
+          "ok": false,
+          "detail": "12 months (req ≥ 18)"
+        },
+        {
+          "label": "Offer validity",
+          "ok": false,
+          "detail": "30 days (req ≥ 90)"
+        },
+        {
+          "label": "Freight",
+          "ok": false,
+          "detail": "Extra 1,20,000"
+        },
+        {
+          "label": "Packing & forwarding",
+          "ok": false,
+          "detail": "Extra 2%"
+        }
+      ],
+      "commercialScore": 100,
+      "combinedScore": 75,
+      "rank": 1,
+      "terms": {
+        "pfText": "P&F @ 2%  94596",
+        "pfPct": 2,
+        "freightText": "Freight (extra, lump sum)  120000",
+        "freightIncluded": false,
+        "freightAmount": 120000,
+        "gstPct": 18,
+        "paymentText": "Payment terms: 30% advance with PO, balance 70% against proforma invoice before dispatch",
+        "advancePct": 30,
+        "deliveryWeeks": 16,
+        "deliveryText": "Delivery: 16 weeks from receipt of advance",
+        "warrantyMonths": 12,
+        "warrantyText": "Warranty: 12 months from date of commissioning",
+        "validityDays": 30,
+        "validityText": "Validity: 30 days",
+        "pfIncluded": false
+      }
+    },
+    {
+      "id": "V3",
+      "name": "Coastal Engineering Works",
+      "fileName": "05_Quotation_Coastal_Eng.docx",
+      "ref": "CEW/OF/26/1193",
+      "date": "2026-11-25",
+      "quotedSubtotal": 5506800,
+      "correctedBasic": 5506800,
+      "arithmeticDelta": 0,
+      "pf": 0,
+      "freight": 0,
+      "loadingMissing": 0,
+      "loadingQty": 0,
+      "discount": 0,
+      "evaluatedCost": 5506800,
+      "gstPct": 12,
+      "gstAmount": 660816,
+      "totalWithGst": 6167616,
+      "advanceCost": 25416,
+      "extras": [
+        {
+          "ref": "11",
+          "description": "Recommended spares for 2 years operation (optional)",
+          "qty": 1,
+          "unit": "Lot",
+          "rate": 145000,
+          "amount": 145000,
+          "optional": true
+        }
+      ],
+      "missingRefs": [],
+      "techScore": 92.9,
+      "deviations": 1,
+      "techStatus": "Conditional",
+      "termsScore": 66.7,
+      "termsChecks": [
+        {
+          "label": "Advance payment",
+          "ok": false,
+          "detail": "20% (max 10%)"
+        },
+        {
+          "label": "Delivery",
+          "ok": true,
+          "detail": "12 wk (req ≤ 12)"
+        },
+        {
+          "label": "Warranty",
+          "ok": true,
+          "detail": "24 months (req ≥ 18)"
+        },
+        {
+          "label": "Offer validity",
+          "ok": false,
+          "detail": "60 days (req ≥ 90)"
+        },
+        {
+          "label": "Freight",
+          "ok": true,
+          "detail": "Included"
+        },
+        {
+          "label": "Packing & forwarding",
+          "ok": true,
+          "detail": "Included"
+        }
+      ],
+      "commercialScore": 95.8,
+      "combinedScore": 92,
+      "rank": 2,
+      "terms": {
+        "gstPct": 12,
+        "paymentText": "Payment terms: 20% advance, 70% on delivery, 10% after commissioning",
+        "advancePct": 20,
+        "deliveryWeeks": 12,
+        "deliveryText": "Delivery: 12 weeks from PO",
+        "warrantyMonths": 24,
+        "warrantyText": "Warranty: 24 months from commissioning",
+        "validityDays": 60,
+        "validityText": "Validity: 60 days",
+        "freightText": "Freight: inclusive, FOR site",
+        "freightIncluded": true,
+        "pfText": "Packing & forwarding: inclusive",
+        "pfIncluded": true
+      }
+    }
+  ],
+  "matrix": [
+    {
+      "ref": "1",
+      "description": "Horizontal centrifugal pump, back pull-out, 150 m3/h @ 32 m head, SS316 impeller, with 22 kW IE3 motor",
+      "unit": "nos",
+      "qty": 4,
+      "estimateRate": 285000,
+      "estimateAmount": 1140000,
+      "specQty": 4,
+      "cells": {
+        "V1": {
+          "qty": 4,
+          "unit": "nos",
+          "rate": 272000,
+          "amount": 1088000,
+          "statedAmount": 1088000,
+          "status": "ok"
+        },
+        "V2": {
+          "qty": 4,
+          "unit": "nos",
+          "rate": 248000,
+          "amount": 992000,
+          "statedAmount": 992000,
+          "status": "ok",
+          "isL1": true
+        },
+        "V3": {
+          "qty": 4,
+          "unit": "nos",
+          "rate": 279000,
+          "amount": 1116000,
+          "statedAmount": 1116000,
+          "status": "ok"
+        }
+      },
+      "l1AcceptableVendor": "V1",
+      "l1Vendor": "V2"
+    },
+    {
+      "ref": "2",
+      "description": "Submersible sludge pump 40 m3/h @ 15 m head, 7.5 kW",
+      "unit": "nos",
+      "qty": 2,
+      "estimateRate": 165000,
+      "estimateAmount": 330000,
+      "specQty": 2,
+      "cells": {
+        "V1": {
+          "qty": 2,
+          "unit": "nos",
+          "rate": 158000,
+          "amount": 316000,
+          "statedAmount": 316000,
+          "status": "ok"
+        },
+        "V2": {
+          "qty": 2,
+          "unit": "nos",
+          "rate": 149000,
+          "amount": 298000,
+          "statedAmount": 298000,
+          "status": "ok",
+          "isL1": true
+        },
+        "V3": {
+          "qty": 2,
+          "unit": "nos",
+          "rate": 161000,
+          "amount": 322000,
+          "statedAmount": 322000,
+          "status": "ok"
+        }
+      },
+      "l1AcceptableVendor": "V1",
+      "l1Vendor": "V2"
+    },
+    {
+      "ref": "3",
+      "description": "Chemical dosing pump, diaphragm type, 0-100 LPH, PVDF head",
+      "unit": "nos",
+      "qty": 6,
+      "estimateRate": 48000,
+      "estimateAmount": 288000,
+      "specQty": 6,
+      "cells": {
+        "V1": {
+          "qty": 6,
+          "unit": "nos",
+          "rate": 46500,
+          "amount": 279000,
+          "statedAmount": 279000,
+          "status": "ok"
+        },
+        "V2": {
+          "qty": 6,
+          "unit": "nos",
+          "rate": 52000,
+          "amount": 312000,
+          "statedAmount": 312000,
+          "status": "ok",
+          "outlier": true
+        },
+        "V3": {
+          "qty": 6,
+          "unit": "nos",
+          "rate": 44000,
+          "amount": 264000,
+          "statedAmount": 264000,
+          "status": "ok",
+          "isL1": true
+        }
+      },
+      "l1Vendor": "V3",
+      "l1AcceptableVendor": "V3"
+    },
+    {
+      "ref": "4",
+      "description": "Motor Control Centre (MCC) 415 V, 12 feeders, IP54, with VFD for 4 main pumps",
+      "unit": "set",
+      "qty": 1,
+      "estimateRate": 1850000,
+      "estimateAmount": 1850000,
+      "specQty": 1,
+      "cells": {
+        "V1": {
+          "qty": 1,
+          "unit": "set",
+          "rate": 1940000,
+          "amount": 1940000,
+          "statedAmount": 1940000,
+          "status": "ok"
+        },
+        "V2": {
+          "qty": 1,
+          "unit": "set",
+          "rate": 1720000,
+          "amount": 1720000,
+          "statedAmount": 1720000,
+          "status": "ok",
+          "isL1": true
+        },
+        "V3": {
+          "qty": 1,
+          "unit": "set",
+          "rate": 1810000,
+          "amount": 1810000,
+          "statedAmount": 1810000,
+          "status": "ok"
+        }
+      },
+      "l1Vendor": "V2",
+      "l1AcceptableVendor": "V3"
+    },
+    {
+      "ref": "5",
+      "description": "Ductile iron pipe DN200 K9 class with fittings",
+      "unit": "m",
+      "qty": 120,
+      "estimateRate": 4200,
+      "estimateAmount": 504000,
+      "specQty": 120,
+      "cells": {
+        "V1": {
+          "qty": 120,
+          "unit": "m",
+          "rate": 3950,
+          "amount": 474000,
+          "statedAmount": 474000,
+          "status": "ok"
+        },
+        "V2": {
+          "qty": 100,
+          "unit": "m",
+          "rate": 3800,
+          "amount": 456000,
+          "statedAmount": 380000,
+          "status": "qty",
+          "isL1": true
+        },
+        "V3": {
+          "qty": 120,
+          "unit": "m",
+          "rate": 4100,
+          "amount": 492000,
+          "statedAmount": 492000,
+          "status": "ok"
+        }
+      },
+      "l1AcceptableVendor": "V1",
+      "l1Vendor": "V2"
+    },
+    {
+      "ref": "6",
+      "description": "Butterfly valve DN200 PN16, CI body, SS316 disc",
+      "unit": "nos",
+      "qty": 12,
+      "estimateRate": 22500,
+      "estimateAmount": 270000,
+      "specQty": 12,
+      "cells": {
+        "V1": {
+          "qty": 12,
+          "unit": "nos",
+          "rate": 21800,
+          "amount": 261600,
+          "statedAmount": 271600,
+          "status": "arith"
+        },
+        "V2": {
+          "qty": 12,
+          "unit": "nos",
+          "rate": 19900,
+          "amount": 238800,
+          "statedAmount": 238800,
+          "status": "ok",
+          "isL1": true
+        },
+        "V3": {
+          "qty": 12,
+          "unit": "nos",
+          "rate": 23900,
+          "amount": 286800,
+          "statedAmount": 286800,
+          "status": "ok",
+          "outlier": true
+        }
+      },
+      "l1AcceptableVendor": "V1",
+      "l1Vendor": "V2"
+    },
+    {
+      "ref": "7",
+      "description": "Non-return valve DN200 dual plate PN16",
+      "unit": "nos",
+      "qty": 4,
+      "estimateRate": 28000,
+      "estimateAmount": 112000,
+      "specQty": 4,
+      "cells": {
+        "V1": {
+          "qty": 4,
+          "unit": "nos",
+          "rate": 26500,
+          "amount": 106000,
+          "statedAmount": 106000,
+          "status": "ok"
+        },
+        "V2": {
+          "qty": 4,
+          "unit": "nos",
+          "rate": 24000,
+          "amount": 96000,
+          "statedAmount": 96000,
+          "status": "ok",
+          "isL1": true
+        },
+        "V3": {
+          "qty": 4,
+          "unit": "nos",
+          "rate": 27500,
+          "amount": 110000,
+          "statedAmount": 110000,
+          "status": "ok"
+        }
+      },
+      "l1AcceptableVendor": "V1",
+      "l1Vendor": "V2"
+    },
+    {
+      "ref": "8",
+      "description": "Electromagnetic flow meter DN200, accuracy 0.5%",
+      "unit": "nos",
+      "qty": 2,
+      "estimateRate": 135000,
+      "estimateAmount": 270000,
+      "specQty": 2,
+      "cells": {
+        "V1": {
+          "qty": 2,
+          "unit": "nos",
+          "rate": 128000,
+          "amount": 256000,
+          "statedAmount": 256000,
+          "status": "ok"
+        },
+        "V2": {
+          "qty": null,
+          "unit": "",
+          "rate": null,
+          "amount": null,
+          "statedAmount": null,
+          "status": "missing"
+        },
+        "V3": {
+          "qty": 2,
+          "unit": "nos",
+          "rate": 124000,
+          "amount": 248000,
+          "statedAmount": 248000,
+          "status": "ok",
+          "isL1": true
+        }
+      },
+      "l1Vendor": "V3",
+      "l1AcceptableVendor": "V3"
+    },
+    {
+      "ref": "9",
+      "description": "Ultrasonic level transmitter 0-6 m range",
+      "unit": "nos",
+      "qty": 3,
+      "estimateRate": 62000,
+      "estimateAmount": 186000,
+      "specQty": 4,
+      "cells": {
+        "V1": {
+          "qty": 3,
+          "unit": "nos",
+          "rate": 58500,
+          "amount": 175500,
+          "statedAmount": 175500,
+          "status": "ok"
+        },
+        "V2": {
+          "qty": 3,
+          "unit": "nos",
+          "rate": 61000,
+          "amount": 183000,
+          "statedAmount": 183000,
+          "status": "ok"
+        },
+        "V3": {
+          "qty": 3,
+          "unit": "nos",
+          "rate": 56000,
+          "amount": 168000,
+          "statedAmount": 168000,
+          "status": "ok",
+          "isL1": true
+        }
+      },
+      "l1Vendor": "V3",
+      "l1AcceptableVendor": "V3"
+    },
+    {
+      "ref": "10",
+      "description": "Installation, testing and commissioning",
+      "unit": "lot",
+      "qty": 1,
+      "estimateRate": 650000,
+      "estimateAmount": 650000,
+      "specQty": 1,
+      "cells": {
+        "V1": {
+          "qty": 1,
+          "unit": "lot",
+          "rate": 620000,
+          "amount": 620000,
+          "statedAmount": 620000,
+          "status": "ok"
+        },
+        "V2": {
+          "qty": 1,
+          "unit": "lot",
+          "rate": 510000,
+          "amount": 510000,
+          "statedAmount": 510000,
+          "status": "ok",
+          "isL1": true
+        },
+        "V3": {
+          "qty": 1,
+          "unit": "lot",
+          "rate": 690000,
+          "amount": 690000,
+          "statedAmount": 690000,
+          "status": "ok",
+          "outlier": true
+        }
+      },
+      "l1AcceptableVendor": "V1",
+      "l1Vendor": "V2"
+    }
+  ],
+  "tech": [
+    {
+      "parameter": "Rated flow",
+      "requirement": ">= 150 m3/h",
+      "cells": {
+        "V1": {
+          "offered": "150 m3/h",
+          "status": "Compliant"
+        },
+        "V2": {
+          "offered": "150 m3/h",
+          "status": "Compliant"
+        },
+        "V3": {
+          "offered": "155 m3/h",
+          "status": "Exceeds",
+          "note": "Above the minimum"
+        }
+      }
+    },
+    {
+      "parameter": "Rated head",
+      "requirement": ">= 32 m",
+      "cells": {
+        "V1": {
+          "offered": "33 m",
+          "status": "Exceeds",
+          "note": "Above the minimum"
+        },
+        "V2": {
+          "offered": "32 m",
+          "status": "Compliant"
+        },
+        "V3": {
+          "offered": "32 m",
+          "status": "Compliant"
+        }
+      }
+    },
+    {
+      "parameter": "Pump efficiency at duty point",
+      "requirement": ">= 78 %",
+      "cells": {
+        "V1": {
+          "offered": "79 %",
+          "status": "Exceeds",
+          "note": "Above the minimum"
+        },
+        "V2": {
+          "offered": "76 %",
+          "status": "Deviation",
+          "note": "Below minimum 78 %"
+        },
+        "V3": {
+          "offered": "80 %",
+          "status": "Exceeds",
+          "note": "Above the minimum"
+        }
+      }
+    },
+    {
+      "parameter": "Pump speed",
+      "requirement": "<= 1500 rpm",
+      "cells": {
+        "V1": {
+          "offered": "1475 rpm",
+          "status": "Compliant"
+        },
+        "V2": {
+          "offered": "2900 rpm",
+          "status": "Deviation",
+          "note": "Above maximum 1500 rpm"
+        },
+        "V3": {
+          "offered": "1470 rpm",
+          "status": "Compliant"
+        }
+      }
+    },
+    {
+      "parameter": "NPSH required",
+      "requirement": "<= 4.5 m",
+      "cells": {
+        "V1": {
+          "offered": "4.2 m",
+          "status": "Compliant"
+        },
+        "V2": {
+          "offered": "5.1 m",
+          "status": "Deviation",
+          "note": "Above maximum 4.5 m"
+        },
+        "V3": {
+          "offered": "4.0 m",
+          "status": "Compliant"
+        }
+      }
+    },
+    {
+      "parameter": "Impeller material",
+      "requirement": "SS316",
+      "cells": {
+        "V1": {
+          "offered": "SS316",
+          "status": "Compliant"
+        },
+        "V2": {
+          "offered": "SS304",
+          "status": "Deviation",
+          "note": "Lower grade than required (SS316)"
+        },
+        "V3": {
+          "offered": "SS316",
+          "status": "Compliant"
+        }
+      }
+    },
+    {
+      "parameter": "Casing material",
+      "requirement": "CI FG260 or better",
+      "cells": {
+        "V1": {
+          "offered": "CI FG260",
+          "status": "Compliant"
+        },
+        "V2": {
+          "offered": "CI FG260",
+          "status": "Compliant"
+        },
+        "V3": {
+          "offered": "SG iron",
+          "status": "Exceeds",
+          "note": "Better than specified"
+        }
+      }
+    },
+    {
+      "parameter": "Mechanical seal",
+      "requirement": "Cartridge type",
+      "cells": {
+        "V1": {
+          "offered": "Cartridge type",
+          "status": "Compliant"
+        },
+        "V2": {
+          "offered": "Gland packing",
+          "status": "Deviation",
+          "note": "Different type from the one specified"
+        },
+        "V3": {
+          "offered": "Cartridge type",
+          "status": "Compliant"
+        }
+      }
+    },
+    {
+      "parameter": "Motor efficiency class",
+      "requirement": "IE3 or better",
+      "cells": {
+        "V1": {
+          "offered": "IE3",
+          "status": "Compliant"
+        },
+        "V2": {
+          "offered": "IE2",
+          "status": "Deviation",
+          "note": "Lower grade than required (IE3 or better)"
+        },
+        "V3": {
+          "offered": "IE3",
+          "status": "Compliant"
+        }
+      }
+    },
+    {
+      "parameter": "Motor protection",
+      "requirement": "IP55 or better",
+      "cells": {
+        "V1": {
+          "offered": "IP55",
+          "status": "Compliant"
+        },
+        "V2": {
+          "offered": "IP55",
+          "status": "Compliant"
+        },
+        "V3": {
+          "offered": "IP55",
+          "status": "Compliant"
+        }
+      }
+    },
+    {
+      "parameter": "Insulation class",
+      "requirement": "Class F",
+      "cells": {
+        "V1": {
+          "offered": "Class F",
+          "status": "Compliant"
+        },
+        "V2": {
+          "offered": "Class F",
+          "status": "Compliant"
+        },
+        "V3": {
+          "offered": "Class F",
+          "status": "Compliant"
+        }
+      }
+    },
+    {
+      "parameter": "MCC enclosure",
+      "requirement": "IP54 or better",
+      "cells": {
+        "V1": {
+          "offered": "IP54",
+          "status": "Compliant"
+        },
+        "V2": {
+          "offered": "IP54",
+          "status": "Compliant"
+        },
+        "V3": {
+          "offered": "IP42",
+          "status": "Deviation",
+          "note": "Lower grade than required (IP54 or better)"
+        }
+      }
+    },
+    {
+      "parameter": "Flow meter accuracy",
+      "requirement": "<= 0.5 %",
+      "cells": {
+        "V1": {
+          "offered": "0.5 %",
+          "status": "Compliant"
+        },
+        "V2": {
+          "offered": "—",
+          "status": "Not stated",
+          "note": "Item 8 not quoted"
+        },
+        "V3": {
+          "offered": "0.5 %",
+          "status": "Compliant"
+        }
+      }
+    },
+    {
+      "parameter": "Valve pressure rating",
+      "requirement": "PN16",
+      "cells": {
+        "V1": {
+          "offered": "PN16",
+          "status": "Compliant"
+        },
+        "V2": {
+          "offered": "PN16",
+          "status": "Compliant"
+        },
+        "V3": {
+          "offered": "PN16",
+          "status": "Compliant"
+        }
+      }
+    }
+  ],
+  "discrepancies": [
+    {
+      "id": "D-001",
+      "severity": "High",
+      "category": "Cross-document",
+      "vendor": "Spec vs BOQ",
+      "item": "9. Ultrasonic level transmitter 0-6 m range",
+      "finding": "Specification scope lists 4 nos but the BOQ has 3. Vendors priced the BOQ quantity.",
+      "impact": 62000,
+      "action": "Confirm the correct quantity with engineering and issue a BOQ corrigendum to all bidders."
+    },
+    {
+      "id": "D-002",
+      "severity": "High",
+      "category": "Arithmetic",
+      "vendor": "Apex Fluid Systems Pvt Ltd",
+      "item": "6. Butterfly valve DN200 PN16, CI body, SS316…",
+      "finding": "Amount 2,71,600 does not equal 12 × 21,800 = 2,61,600.",
+      "impact": 10000,
+      "action": "Evaluate on the corrected amount and ask the vendor to confirm the unit rate in writing."
+    },
+    {
+      "id": "D-003",
+      "severity": "High",
+      "category": "Quantity",
+      "vendor": "Bharat Pumps & Controls",
+      "item": "5. Ductile iron pipe DN200 K9 class with fitti…",
+      "finding": "Quoted 100 m against BOQ 120 m (short by 20).",
+      "impact": 76000,
+      "action": "Evaluation loads the shortfall at the vendor's own rate. Ask the vendor to quote the full quantity."
+    },
+    {
+      "id": "D-004",
+      "severity": "High",
+      "category": "Technical",
+      "vendor": "Bharat Pumps & Controls",
+      "item": "Pump efficiency at duty point",
+      "finding": "Offered 76 % against requirement >= 78 %. Below minimum 78 %",
+      "action": "Seek compliance at no extra cost, or record a formal deviation with engineering approval."
+    },
+    {
+      "id": "D-005",
+      "severity": "High",
+      "category": "Technical",
+      "vendor": "Bharat Pumps & Controls",
+      "item": "Pump speed",
+      "finding": "Offered 2900 rpm against requirement <= 1500 rpm. Above maximum 1500 rpm",
+      "action": "Seek compliance at no extra cost, or record a formal deviation with engineering approval."
+    },
+    {
+      "id": "D-006",
+      "severity": "High",
+      "category": "Technical",
+      "vendor": "Bharat Pumps & Controls",
+      "item": "NPSH required",
+      "finding": "Offered 5.1 m against requirement <= 4.5 m. Above maximum 4.5 m",
+      "action": "Seek compliance at no extra cost, or record a formal deviation with engineering approval."
+    },
+    {
+      "id": "D-007",
+      "severity": "High",
+      "category": "Technical",
+      "vendor": "Bharat Pumps & Controls",
+      "item": "Impeller material",
+      "finding": "Offered SS304 against requirement SS316. Lower grade than required (SS316)",
+      "action": "Seek compliance at no extra cost, or record a formal deviation with engineering approval."
+    },
+    {
+      "id": "D-008",
+      "severity": "High",
+      "category": "Technical",
+      "vendor": "Bharat Pumps & Controls",
+      "item": "Mechanical seal",
+      "finding": "Offered Gland packing against requirement Cartridge type. Different type from the one specified",
+      "action": "Seek compliance at no extra cost, or record a formal deviation with engineering approval."
+    },
+    {
+      "id": "D-009",
+      "severity": "High",
+      "category": "Technical",
+      "vendor": "Bharat Pumps & Controls",
+      "item": "Motor efficiency class",
+      "finding": "Offered IE2 against requirement IE3 or better. Lower grade than required (IE3 or better)",
+      "action": "Seek compliance at no extra cost, or record a formal deviation with engineering approval."
+    },
+    {
+      "id": "D-010",
+      "severity": "High",
+      "category": "Technical",
+      "vendor": "Coastal Engineering Works",
+      "item": "MCC enclosure",
+      "finding": "Offered IP42 against requirement IP54 or better. Lower grade than required (IP54 or better)",
+      "action": "Seek compliance at no extra cost, or record a formal deviation with engineering approval."
+    },
+    {
+      "id": "D-011",
+      "severity": "High",
+      "category": "Scope",
+      "vendor": "Bharat Pumps & Controls",
+      "item": "8. Electromagnetic flow meter DN200, accuracy…",
+      "finding": "Item not quoted. Loaded at 1,28,000/nos (highest other bid) = 2,56,000.",
+      "impact": 256000,
+      "action": "Ask the vendor to quote the item or confirm the exclusion in writing."
+    },
+    {
+      "id": "D-012",
+      "severity": "High",
+      "category": "Validity",
+      "vendor": "Bharat Pumps & Controls",
+      "finding": "Offer dated 2026-10-28 with 30 days validity expired on 2026-11-27.",
+      "action": "Obtain a written validity extension before award; prices may be revised."
+    },
+    {
+      "id": "D-013",
+      "severity": "Medium",
+      "category": "Technical",
+      "vendor": "Bharat Pumps & Controls",
+      "item": "Flow meter accuracy",
+      "finding": "No value offered for \"Flow meter accuracy\" (required <= 0.5 %). Item 8 not quoted",
+      "action": "Request the guaranteed value / data sheet."
+    },
+    {
+      "id": "D-014",
+      "severity": "Medium",
+      "category": "Rate",
+      "vendor": "Bharat Pumps & Controls",
+      "item": "3. Chemical dosing pump, diaphragm type, 0-100…",
+      "finding": "Rate 52,000 is 14.9% above the median of other bids (45,250).",
+      "impact": 40500,
+      "action": "Negotiate towards the median rate or ask for a cost breakdown."
+    },
+    {
+      "id": "D-015",
+      "severity": "Medium",
+      "category": "Rate",
+      "vendor": "Coastal Engineering Works",
+      "item": "6. Butterfly valve DN200 PN16, CI body, SS316…",
+      "finding": "Rate 23,900 is 14.6% above the median of other bids (20,850).",
+      "impact": 36600,
+      "action": "Negotiate towards the median rate or ask for a cost breakdown."
+    },
+    {
+      "id": "D-016",
+      "severity": "Medium",
+      "category": "Rate",
+      "vendor": "Coastal Engineering Works",
+      "item": "10. Installation, testing and commissioning",
+      "finding": "Rate 6,90,000 is 22.1% above the median of other bids (5,65,000).",
+      "impact": 125000,
+      "action": "Negotiate towards the median rate or ask for a cost breakdown."
+    },
+    {
+      "id": "D-017",
+      "severity": "Medium",
+      "category": "Commercial",
+      "vendor": "Bharat Pumps & Controls",
+      "finding": "Advance payment: 30% (max 10%) does not meet the specification.",
+      "action": "Negotiate advance down to the specified limit, backed by an advance bank guarantee."
+    },
+    {
+      "id": "D-018",
+      "severity": "Medium",
+      "category": "Commercial",
+      "vendor": "Bharat Pumps & Controls",
+      "finding": "Offer validity: 30 days (req ≥ 90) does not meet the specification.",
+      "action": "Ask the vendor to extend validity to cover the approval cycle."
+    },
+    {
+      "id": "D-019",
+      "severity": "Medium",
+      "category": "Commercial",
+      "vendor": "Coastal Engineering Works",
+      "finding": "Advance payment: 20% (max 10%) does not meet the specification.",
+      "action": "Negotiate advance down to the specified limit, backed by an advance bank guarantee."
+    },
+    {
+      "id": "D-020",
+      "severity": "Medium",
+      "category": "Commercial",
+      "vendor": "Coastal Engineering Works",
+      "finding": "Offer validity: 60 days (req ≥ 90) does not meet the specification.",
+      "action": "Ask the vendor to extend validity to cover the approval cycle."
+    },
+    {
+      "id": "D-021",
+      "severity": "Medium",
+      "category": "Tax",
+      "vendor": "Coastal Engineering Works",
+      "finding": "GST quoted at 12% while the specification applies 18%.",
+      "impact": 330408,
+      "action": "Verify HSN codes and the applicable GST rate; a wrong rate shifts the landed cost and input-credit claim."
+    },
+    {
+      "id": "D-022",
+      "severity": "Low",
+      "category": "Unit",
+      "vendor": "Coastal Engineering Works",
+      "item": "5. Ductile iron pipe DN200 K9 class with fitti…",
+      "finding": "Priced per \"Length (6 m)\" against BOQ unit \"m\". Normalised: 20 × 6 = 120 m at 4,100/m.",
+      "action": "No action for evaluation; state the BOQ unit in the purchase order."
+    },
+    {
+      "id": "D-023",
+      "severity": "Low",
+      "category": "Scope",
+      "vendor": "Coastal Engineering Works",
+      "item": "Recommended spares for 2 years operation (optio…",
+      "finding": "Optional item not in the BOQ: 1,45,000 (excluded from evaluation).",
+      "action": "Decide whether the item is needed; use it as a negotiation lever if not."
+    },
+    {
+      "id": "D-024",
+      "severity": "Low",
+      "category": "Commercial",
+      "vendor": "Apex Fluid Systems Pvt Ltd",
+      "finding": "Packing & forwarding: Extra 1% does not meet the specification.",
+      "action": "Negotiate compliance with the specified commercial conditions."
+    },
+    {
+      "id": "D-025",
+      "severity": "Low",
+      "category": "Commercial",
+      "vendor": "Bharat Pumps & Controls",
+      "finding": "Delivery: 16 wk (req ≤ 12) does not meet the specification.",
+      "action": "Negotiate compliance with the specified commercial conditions."
+    },
+    {
+      "id": "D-026",
+      "severity": "Low",
+      "category": "Commercial",
+      "vendor": "Bharat Pumps & Controls",
+      "finding": "Warranty: 12 months (req ≥ 18) does not meet the specification.",
+      "action": "Negotiate compliance with the specified commercial conditions."
+    },
+    {
+      "id": "D-027",
+      "severity": "Low",
+      "category": "Commercial",
+      "vendor": "Bharat Pumps & Controls",
+      "finding": "Freight: Extra 1,20,000 does not meet the specification.",
+      "action": "Negotiate compliance with the specified commercial conditions."
+    },
+    {
+      "id": "D-028",
+      "severity": "Low",
+      "category": "Commercial",
+      "vendor": "Bharat Pumps & Controls",
+      "finding": "Packing & forwarding: Extra 2% does not meet the specification.",
+      "action": "Negotiate compliance with the specified commercial conditions."
+    }
+  ],
+  "opportunities": [
+    {
+      "id": "O-1",
+      "type": "Correction",
+      "title": "Correct arithmetic errors before PO",
+      "saving": 10000,
+      "confidence": "High",
+      "detail": "Apex Fluid Systems Pvt Ltd's quoted sub-total is 10,000 higher than qty × rate. Issue the PO on corrected line amounts."
+    },
+    {
+      "id": "O-2",
+      "type": "Negotiation",
+      "title": "Match the lowest technically eligible line rates",
+      "saving": 160500,
+      "confidence": "Medium",
+      "detail": "Use competing eligible bids as benchmarks: item 3 to 44,000 (Coastal Engineering Works, saves 15,000); item 4 to 18,10,000 (Coastal Engineering Works, saves 1,30,000); item 8 to 1,24,000 (Coastal Engineering Works, saves 8,000); item 9 to 56,000 (Coastal Engineering Works, saves 7,500)."
+    },
+    {
+      "id": "O-3",
+      "type": "Negotiation",
+      "title": "Stretch target from non-compliant bids",
+      "saving": 364800,
+      "confidence": "Low",
+      "detail": "Bids that failed technical evaluation still show where the market is on comparable items (valves, pipes, installation). Use them as a soft reference only; their pump prices reflect a lower specification."
+    },
+    {
+      "id": "O-4",
+      "type": "Commercial terms",
+      "title": "Ask for packing, forwarding and freight to be absorbed",
+      "saving": 55161,
+      "confidence": "Medium",
+      "detail": "The specification asks for FOR-site, inclusive prices. Apex Fluid Systems Pvt Ltd adds P&F 55,161."
+    },
+    {
+      "id": "O-5",
+      "type": "Award strategy",
+      "title": "Split award by lowest eligible line price (alternative)",
+      "saving": 160500,
+      "confidence": "Low",
+      "detail": "Apex Fluid Systems Pvt Ltd: items 1, 2, 5, 6, 7, 10 | Coastal Engineering Works: items 3, 4, 8, 9. Splits single-point responsibility for performance guarantees; consider only for loosely coupled items (pipes, valves, instruments). Not additive with negotiation savings."
+    },
+    {
+      "id": "O-6",
+      "type": "Scope",
+      "title": "Decide on optional item from Coastal Engineering Works",
+      "saving": 0,
+      "confidence": "Low",
+      "detail": "\"Recommended spares for 2 years operation (optional)\" at 1,45,000. If spares are needed, ask the recommended vendor for a matching offer or bundle it as a negotiation lever."
+    },
+    {
+      "id": "O-7",
+      "type": "Scope",
+      "title": "Budget for scope gaps between spec and BOQ",
+      "saving": 0,
+      "confidence": "High",
+      "detail": "9. Ultrasonic level transmitter 0-6 m range: about 62,000 at estimate rates is not in any price. Resolve before award to avoid a variation order."
+    }
+  ],
+  "recommendation": {
+    "vendorId": "V1",
+    "lowestEvaluatedId": "V2",
+    "lowestAcceptableId": "V3",
+    "headline": "Recommend Apex Fluid Systems Pvt Ltd at 55,71,261 (ex-GST, evaluated), subject to conditions.",
+    "reasons": [
+      "Highest techno-commercial score 95.2/100 (commercial 94.7, technical 100, terms 83.3; weights 60/30/10).",
+      "Evaluated cost 55,71,261 ex-GST, rank L3 of 3.",
+      "Bharat Pumps & Controls is L1 at 52,76,396 but is technically not acceptable (6 deviations).",
+      "Coastal Engineering Works is the lowest technically eligible bid (55,06,800), 64,461 cheaper, but is conditional (1 deviation) and meets 4/6 commercial conditions."
+    ],
+    "conditions": [
+      "Order on corrected values: quoted total overstated by 10,000.",
+      "Bring packing & forwarding in line with the specification (offered: Extra 1%)."
+    ]
+  }
+}

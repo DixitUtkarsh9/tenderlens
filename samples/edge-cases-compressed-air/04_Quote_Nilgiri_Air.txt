@@ -1,0 +1,40 @@
+NILGIRI AIR SYSTEMS LLP
+14 Race Course Road, Coimbatore 641018
+
+Offer Ref: NAS/2026/0091      Date: 28 Nov 2026
+To: Deccan Forge & Castings Ltd (fictional)
+Sub: Our offer against your enquiry RFQ/CA/2026/207
+
+Dear Sir, we are pleased to submit our offer as below.
+
+Item | Description | Qty | Unit | Rate | Amount
+1 | Oil free screw compressor 500 cfm, 7.5 bar, 75 kW, IE4 motor | 2 | No | 30,90,000 | 61,80,000
+2 | Refrigerated dryer 600 cfm | 2 | No | 4,70,000 | 9,40,000
+3 | Air receiver 5 m3 | 1 | No | 3,95,000 | 3,95,000
+4 | Coalescing filter 0.01 micron | 4 | No | 70,000 | 2,80,000
+5 | Aluminium pipe 63 mm | 250 | m | 2,250 | 5,62,500
+6 | Ball valve 63 mm | 20 | No | 7,000 | 1,40,000
+7 | NRV 80 mm | 2 | No | 19,000 | 38,000
+8 | Sequencer controller | 1 | Set | 5,80,000 | 5,80,000
+10 | Installation and commissioning | 1 | Lot | 7,20,000 | 7,20,000
+ | Total | | | | 98,35,500
+11 | ALTERNATE: VSD compressor 500 cfm in lieu of item 1 (optional) | 2 | No | 39,50,000 | 79,00,000
+
+Note: Thermal mass flow meters are not in our scope.
+
+Our prices are valid for 3 months. The compressors carry a warranty of 2 years from commissioning. Delivery: 60 days from receipt of PO with advance. Payment: 25% advance along with PO, 75% against pro-forma invoice before dispatch. Freight and insurance extra at actuals. P&F included. GST 18% extra.
+
+Parameter | Offered
+Free air delivery | 505 cfm at 7.5 bar
+Working pressure | 7.5 bar
+Specific power | 16.9 kW/100 cfm
+Oil content at outlet | Class 0
+Noise level | 70 dB(A)
+Pressure dew point | +3 deg C
+Motor efficiency class | IE4
+Motor enclosure | IP55
+Receiver design code | IS 2825, IBR approved
+Pipe material | Aluminium alloy, powder coated
+Controller | Complied
+
+For Nilgiri Air Systems LLP, Authorised Signatory

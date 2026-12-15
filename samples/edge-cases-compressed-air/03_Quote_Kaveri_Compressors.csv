@@ -1,0 +1,38 @@
+Kaveri Compressors Pvt. Ltd.
+"No. 18, SIPCOT Phase II, Hosur 635109"
+Quote No:,KCPL/Q/2026/311
+Quote Date:,02/12/2026
+To: Deccan Forge & Castings Ltd (fictional)
+Ref: RFQ/CA/2026/207
+
+Sl No.,Particulars,Qnty,UOM,Unit Price (Rs.),Value (Rs.)
+1,"Refrig. dryer 600 CFM, PDP +3 C",2,Each,"4,40,000","Rs. 8,80,000"
+2,Screw compressor oil free 500 CFM 7.5 bar 75kW,2,Nos,"Rs. 31,50,000","Rs. 63,00,000"
+3,Air receiver 5 m3 IBR,1,Nos,"3,60,000","Rs. 3,60,000"
+4,Coalescing filter 0.01 micron,4,Each,"62,000","Rs. 2,48,000"
+5,Al pipe 63 mm incl. fittings,250,RMT,"2,050","Rs. 5,12,500"
+6,Ball valve 63NB,20,Nos,"6,200","Rs. 1,24,000"
+7,NRV 80 NB,2,Nos,"17,500","Rs. 35,000"
+8,Master controller / sequencer,1,Set,5.2 lakh,"Rs. 5,20,000"
+9,Thermal mass flowmeter 80 mm,2,Nos,"1,35,000","Rs. 2,70,000"
+10,"Erection, testing & commissioning",1,Lot,"6,80,000","Rs. 6,80,000"
+,Total,,,,"99,29,500"
+,Less: special discount @ 2%,,,,"-1,98,590"
+,Net total,,,,"97,30,910"
+,GST @ 18% extra,,,,
+
+"Terms: Payment 10% advance, balance against delivery; Delivery 12 weeks from PO; Warranty 18 months from commissioning; Validity 60 days; Freight extra at actuals; Packing included"
+
+Parameter,Offered
+Free air delivery,500 cfm at 7.5 bar
+Working pressure,7.5 bar
+Specific power,17.8 kW/100 cfm
+Oil content at outlet,Class 0
+Noise level,75 dB(A)
+Pressure dew point,+3 deg C
+Motor efficiency class,IE3
+Motor enclosure,IP55
+Receiver design code,"IS 2825, IBR"
+Pipe material,Aluminium
+Controller,"Sequencer, 6 compressors"
+Flow meter accuracy,±1 % of reading
