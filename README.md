@@ -2,7 +2,7 @@
 
 AI-assisted techno-commercial evaluation for manufacturing projects. You drop in vendor quotations, the BOQ and the technical specification. TenderLens reads them, builds the comparative statement, checks technical compliance, lists discrepancies, finds cost savings and writes the evaluation report.
 
-**Live demo:** https://claude.ai/artifact/46h5TAJQmiKTyUyz3SPipy (opens with a sample project loaded)
+**Live demo:** (https://tenderlens-topaz.vercel.app) (opens with a sample project loaded)
 
 **Demo video:** [docs/demo/tenderlens-demo.mp4](docs/demo/tenderlens-demo.mp4) (56 s walkthrough)
 
